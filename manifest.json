@@ -1,0 +1,16 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Akıllı Tarla Asist",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Akıllı Tarla Asist",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "id": "tarla-asist",
+  "categories": [
+    "finance",
+    "weather"
+  ]
+}
