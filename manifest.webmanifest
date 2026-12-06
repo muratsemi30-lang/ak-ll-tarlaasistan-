@@ -4,9 +4,9 @@
   "display": "standalone",
   "name": "Akilli Tarla Asist",
   "orientation": "any",
-  "scope": "/",
+  "scope": "/ak-ll-tarlaasistan-/",
   "short_name": "Akilli Tarla Asist",
-  "start_url": "/",
+  "start_url": "/ak-ll-tarlaasistan-/",
   "theme_color": "#ffffff",
   "id": "tarla-asist",
   "categories": [
