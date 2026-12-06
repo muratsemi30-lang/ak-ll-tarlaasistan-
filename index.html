@@ -1,0 +1,2171 @@
+<!DOCTYPE html>
+<html lang="tr"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwNTEyNTE4MzA2MzkxODMwODc2NyIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiIwOThkY2YxNmNjY2UyZjVlYjU0NDAzNTk3ZTE1NmZmYS1ha2lsbGlfdGFybGFfYXNpc3RhbmkuaHRtbC0yMjMifSwiZXhwIjoxNzk2NDE0OTI0LCJpYXQiOjE3OTY0MTEzMjQsImFsZyI6IlJTMjU2In0.MtIx8RoLBl0T1Ez_fV1WsTTyjUZ9ug71kmyGzGPqFAVjRxRXFwW9fxqj0RAYVcW3O6YXj_TQmcys7ZUkJyQwLS1j9ldw2Lo5uVxYsTgKSqj9OJ77o5xAwz9UG94Mx5P8_djYEJmjWBdOzSWH_HcSH4PIYzk_LyHmcD7zgGnnV4YHwqkO9Ff5zHYdKOnHI73xDMbpV4f5EnuSXg11OxS5kGGlD37aqZzHuC1R2dKABOSvZMtJAJjKfd6ZUpHAx1kpyRatZUIkjuXT80eM-QEpGL9HEbUwDHOEwyuee7ZNFPREAZMMsDMIyd-wXBnpVExbSET-WfjRuewjsfNskSkYFg","098dcf16ccce2f5eb54403597e156ffa-akilli_tarla_asistani.html-223")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akıllı Tarla Asistanı</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        tarla: { 50: '#f0fdf4', 100: '#dcfce7', 500: '#16a34a', 600: '#15803d', 700: '#166534' },
+                        gunes: { 50: '#fefce8', 100: '#fef08a', 400: '#facc15', 500: '#eab308', 600: '#ca8a04' },
+                        toprak: { 50: '#fdf8f6', 100: '#f2e8e5', 200: '#eaddd7', 500: '#78350f', 600: '#5c2d0c', 700: '#451a03' },
+                        gok: { 50: '#f0f9ff', 100: '#e0f2fe', 500: '#0ea5e9', 600: '#0284c7' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background: linear-gradient(135deg, #f0fdf4 0%, #fefce8 50%, #f0f9ff 100%); color: #1e293b; }
+        .tab-active { background: linear-gradient(135deg, #facc15, #eab308); color: #14532d; font-weight: 700; box-shadow: 0 2px 8px rgba(234, 179, 8, 0.35); }
+        .glass-card { background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(8px); }
+        .progress-bar { transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1); }
+        .markdown-body p { margin-bottom: 0.5rem; }
+        .markdown-body ul { list-style-type: disc; margin-left: 1.25rem; margin-bottom: 0.5rem; }
+        .markdown-body strong { font-weight: 700; color: #15803d; }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.sticky{position:sticky}.bottom-0{bottom:0px}.left-0{left:0px}.right-0{right:0px}.right-4{right:1rem}.top-0{top:0px}.top-4{top:1rem}.z-40{z-index:40}.z-50{z-index:50}.col-span-full{grid-column:1 / -1}.mx-auto{margin-left:auto;margin-right:auto}.mb-0\.5{margin-bottom:0.125rem}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mr-1{margin-right:0.25rem}.mr-1\.5{margin-right:0.375rem}.mt-1\.5{margin-top:0.375rem}.mt-3{margin-top:0.75rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-\[480px\]{height:480px}.h-fit{height:-moz-fit-content;height:fit-content}.max-h-56{max-height:14rem}.max-h-\[540px\]{max-height:540px}.min-h-screen{min-height:100vh}.w-full{width:100%}.max-w-6xl{max-width:72rem}.max-w-\[85\%\]{max-width:85%}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-between{justify-content:space-between}.justify-around{justify-content:space-around}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-y-auto{overflow-y:auto}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-b-2xl{border-bottom-right-radius:1rem;border-bottom-left-radius:1rem}.rounded-tl-none{border-top-left-radius:0px}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-100{--tw-border-opacity:1;border-color:rgb(254 243 199 / var(--tw-border-opacity, 1))}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-amber-300{--tw-border-opacity:1;border-color:rgb(252 211 77 / var(--tw-border-opacity, 1))}.border-emerald-100{--tw-border-opacity:1;border-color:rgb(209 250 229 / var(--tw-border-opacity, 1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-lime-100{--tw-border-opacity:1;border-color:rgb(236 252 203 / var(--tw-border-opacity, 1))}.border-lime-200{--tw-border-opacity:1;border-color:rgb(217 249 157 / var(--tw-border-opacity, 1))}.border-sky-100{--tw-border-opacity:1;border-color:rgb(224 242 254 / var(--tw-border-opacity, 1))}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253 / var(--tw-border-opacity, 1))}.border-sky-300{--tw-border-opacity:1;border-color:rgb(125 211 252 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-50\/40{background-color:rgb(255 251 235 / 0.4)}.bg-black\/15{background-color:rgb(0 0 0 / 0.15)}.bg-emerald-50\/30{background-color:rgb(236 253 245 / 0.3)}.bg-gok-500{--tw-bg-opacity:1;background-color:rgb(14 165 233 / var(--tw-bg-opacity, 1))}.bg-gunes-100{--tw-bg-opacity:1;background-color:rgb(254 240 138 / var(--tw-bg-opacity, 1))}.bg-sky-100{--tw-bg-opacity:1;background-color:rgb(224 242 254 / var(--tw-bg-opacity, 1))}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255 / var(--tw-bg-opacity, 1))}.bg-sky-50\/40{background-color:rgb(240 249 255 / 0.4)}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-tarla-100{--tw-bg-opacity:1;background-color:rgb(220 252 231 / var(--tw-bg-opacity, 1))}.bg-tarla-600{--tw-bg-opacity:1;background-color:rgb(21 128 61 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-amber-400{--tw-gradient-from:#fbbf24 var(--tw-gradient-from-position);--tw-gradient-to:rgb(251 191 36 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-50{--tw-gradient-from:#fffbeb var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 251 235 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-500{--tw-gradient-from:#f59e0b var(--tw-gradient-from-position);--tw-gradient-to:rgb(245 158 11 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-emerald-500{--tw-gradient-from:#10b981 var(--tw-gradient-from-position);--tw-gradient-to:rgb(16 185 129 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-gok-500{--tw-gradient-from:#0ea5e9 var(--tw-gradient-from-position);--tw-gradient-to:rgb(14 165 233 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-gunes-400{--tw-gradient-from:#facc15 var(--tw-gradient-from-position);--tw-gradient-to:rgb(250 204 21 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-lime-50{--tw-gradient-from:#f7fee7 var(--tw-gradient-from-position);--tw-gradient-to:rgb(247 254 231 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-lime-500{--tw-gradient-from:#84cc16 var(--tw-gradient-from-position);--tw-gradient-to:rgb(132 204 22 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-rose-500{--tw-gradient-from:#f43f5e var(--tw-gradient-from-position);--tw-gradient-to:rgb(244 63 94 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-sky-50{--tw-gradient-from:#f0f9ff var(--tw-gradient-from-position);--tw-gradient-to:rgb(240 249 255 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-tarla-500{--tw-gradient-from:#16a34a var(--tw-gradient-from-position);--tw-gradient-to:rgb(22 163 74 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-tarla-700{--tw-gradient-from:#166534 var(--tw-gradient-from-position);--tw-gradient-to:rgb(22 101 52 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-tarla-600{--tw-gradient-to:rgb(21 128 61 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #15803d var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-amber-500{--tw-gradient-to:#f59e0b var(--tw-gradient-to-position)}.to-blue-50{--tw-gradient-to:#eff6ff var(--tw-gradient-to-position)}.to-blue-600{--tw-gradient-to:#2563eb var(--tw-gradient-to-position)}.to-emerald-50{--tw-gradient-to:#ecfdf5 var(--tw-gradient-to-position)}.to-emerald-600{--tw-gradient-to:#059669 var(--tw-gradient-to-position)}.to-green-600{--tw-gradient-to:#16a34a var(--tw-gradient-to-position)}.to-gunes-600{--tw-gradient-to:#ca8a04 var(--tw-gradient-to-position)}.to-orange-500{--tw-gradient-to:#f97316 var(--tw-gradient-to-position)}.to-red-600{--tw-gradient-to:#dc2626 var(--tw-gradient-to-position)}.to-tarla-600{--tw-gradient-to:#15803d var(--tw-gradient-to-position)}.to-yellow-50{--tw-gradient-to:#fefce8 var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-1\.5{padding:0.375rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-2{padding-bottom:0.5rem}.pb-24{padding-bottom:6rem}.pr-1{padding-right:0.25rem}.pt-1{padding-top:0.25rem}.pt-1\.5{padding-top:0.375rem}.text-center{text-align:center}.font-sans{font-family:Inter, sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.text-amber-100{--tw-text-opacity:1;color:rgb(254 243 199 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-emerald-100{--tw-text-opacity:1;color:rgb(209 250 229 / var(--tw-text-opacity, 1))}.text-emerald-200{--tw-text-opacity:1;color:rgb(167 243 208 / var(--tw-text-opacity, 1))}.text-gok-600{--tw-text-opacity:1;color:rgb(2 132 199 / var(--tw-text-opacity, 1))}.text-gunes-100{--tw-text-opacity:1;color:rgb(254 240 138 / var(--tw-text-opacity, 1))}.text-gunes-600{--tw-text-opacity:1;color:rgb(202 138 4 / var(--tw-text-opacity, 1))}.text-lime-600{--tw-text-opacity:1;color:rgb(101 163 13 / var(--tw-text-opacity, 1))}.text-lime-700{--tw-text-opacity:1;color:rgb(77 124 15 / var(--tw-text-opacity, 1))}.text-lime-800{--tw-text-opacity:1;color:rgb(63 98 18 / var(--tw-text-opacity, 1))}.text-rose-100{--tw-text-opacity:1;color:rgb(255 228 230 / var(--tw-text-opacity, 1))}.text-rose-200{--tw-text-opacity:1;color:rgb(254 205 211 / var(--tw-text-opacity, 1))}.text-sky-100{--tw-text-opacity:1;color:rgb(224 242 254 / var(--tw-text-opacity, 1))}.text-sky-200{--tw-text-opacity:1;color:rgb(186 230 253 / var(--tw-text-opacity, 1))}.text-sky-800{--tw-text-opacity:1;color:rgb(7 89 133 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-tarla-100{--tw-text-opacity:1;color:rgb(220 252 231 / var(--tw-text-opacity, 1))}.text-tarla-600{--tw-text-opacity:1;color:rgb(21 128 61 / var(--tw-text-opacity, 1))}.text-tarla-700{--tw-text-opacity:1;color:rgb(22 101 52 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-white\/90{color:rgb(255 255 255 / 0.9)}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-\[0_-4px_15px_rgba\(0\2c 0\2c 0\2c 0\.06\)\]{--tw-shadow:0 -4px 15px rgba(0,0,0,0.06);--tw-shadow-colored:0 -4px 15px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-gok-600:hover{--tw-bg-opacity:1;background-color:rgb(2 132 199 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-tarla-700:hover{--tw-bg-opacity:1;background-color:rgb(22 101 52 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/15:hover{background-color:rgb(255 255 255 / 0.15)}.hover\:from-amber-600:hover{--tw-gradient-from:#d97706 var(--tw-gradient-from-position);--tw-gradient-to:rgb(217 119 6 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:from-gok-600:hover{--tw-gradient-from:#0284c7 var(--tw-gradient-from-position);--tw-gradient-to:rgb(2 132 199 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:from-gunes-500:hover{--tw-gradient-from:#eab308 var(--tw-gradient-from-position);--tw-gradient-to:rgb(234 179 8 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:from-lime-600:hover{--tw-gradient-from:#65a30d var(--tw-gradient-from-position);--tw-gradient-to:rgb(101 163 13 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:from-tarla-600:hover{--tw-gradient-from:#15803d var(--tw-gradient-from-position);--tw-gradient-to:rgb(21 128 61 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:to-amber-600:hover{--tw-gradient-to:#d97706 var(--tw-gradient-to-position)}.hover\:to-blue-700:hover{--tw-gradient-to:#1d4ed8 var(--tw-gradient-to-position)}.hover\:to-emerald-700:hover{--tw-gradient-to:#047857 var(--tw-gradient-to-position)}.hover\:to-green-700:hover{--tw-gradient-to:#15803d var(--tw-gradient-to-position)}.hover\:to-orange-600:hover{--tw-gradient-to:#ea580c var(--tw-gradient-to-position)}.hover\:to-tarla-700:hover{--tw-gradient-to:#166534 var(--tw-gradient-to-position)}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-amber-400:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(251 191 36 / var(--tw-ring-opacity, 1))}.focus\:ring-tarla-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(22 163 74 / var(--tw-ring-opacity, 1))}@media (min-width: 640px){.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:px-0{padding-left:0px;padding-right:0px}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}}@media (min-width: 768px){.md\:col-span-2{grid-column:span 2 / span 2}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:col-span-2{grid-column:span 2 / span 2}.lg\:flex{display:flex}.lg\:hidden{display:none}.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:pb-10{padding-bottom:2.5rem}}</style></head>
+<body class="min-h-screen flex flex-col font-sans antialiased">
+
+    <!-- Bildirim (Toast) Alanı -->
+    <div id="toast-container" class="fixed top-4 right-4 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+    <!-- Üst Menü -->
+    <header class="bg-gradient-to-r from-tarla-700 via-tarla-600 to-emerald-600 text-white shadow-lg sticky top-0 z-40">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <div class="bg-gradient-to-br from-gunes-400 to-amber-500 text-tarla-700 p-2.5 rounded-2xl shadow-md">
+                    <i class="fa-solid fa-wheat-awn text-xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-base sm:text-lg font-extrabold tracking-tight leading-tight">Akıllı Tarla Asistanı</h1>
+                    <p class="text-[11px] text-tarla-100 font-medium">Canlı Çiftçi Takip &amp; AI Paneli</p>
+                </div>
+            </div>
+            
+            <button onclick="switchTab('backup')" id="sync-chip" class="flex items-center gap-1.5 bg-black/15 hover:bg-black/25 px-3 py-1.5 rounded-xl text-xs font-semibold transition-all"><i class="fa-brands fa-google"></i><span>Giriş Yap</span></button>
+
+            <!-- Masaüstü Sekmeler -->
+            <nav class="hidden lg:flex items-center gap-1.5 bg-black/15 p-1.5 rounded-2xl">
+                <button onclick="switchTab('dashboard')" id="nav-dashboard" class="nav-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all text-white/90 hover:bg-white/15">
+                    <i class="fa-solid fa-chart-pie mr-1"></i>Özet
+                </button>
+                <button onclick="switchTab('fields')" id="nav-fields" class="nav-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all text-white/90 hover:bg-white/15">
+                    <i class="fa-solid fa-map-location-dot mr-1"></i>Tarlalar
+                </button>
+                <button onclick="switchTab('fertilizer')" id="nav-fertilizer" class="nav-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all text-white/90 hover:bg-white/15">
+                    <i class="fa-solid fa-seedling mr-1"></i>Gübreleme
+                </button>
+                <button onclick="switchTab('foliar')" id="nav-foliar" class="nav-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all text-white/90 hover:bg-white/15">
+                    <i class="fa-solid fa-leaf mr-1"></i>Yaprak Gübresi
+                </button>
+                <button onclick="switchTab('other')" id="nav-other" class="nav-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all text-white/90 hover:bg-white/15">
+                    <i class="fa-solid fa-tractor mr-1"></i>Alet / İşlem
+                </button>
+                <button onclick="switchTab('irrigation')" id="nav-irrigation" class="nav-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all text-white/90 hover:bg-white/15"><i class="fa-solid fa-droplet mr-1"></i>Sulama</button>
+                <button onclick="switchTab('ai')" id="nav-ai" class="nav-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all text-gunes-100 hover:bg-white/15 text-white/90">
+                    <i class="fa-solid fa-robot mr-1"></i>Yapay Zeka
+                </button>
+                <button onclick="switchTab('backup')" id="nav-backup" class="nav-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all tab-active">
+                    <i class="fa-solid fa-download mr-1"></i>İndir / Yedekle
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobil Alt Menü -->
+    <nav class="lg:hidden fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur-md border-t border-emerald-100 shadow-[0_-4px_15px_rgba(0,0,0,0.06)] z-40 flex justify-around items-center py-1.5 px-1">
+        <button onclick="switchTab('dashboard')" id="mob-dashboard" class="mob-btn flex flex-col items-center p-1 text-[10px] text-slate-500"><i class="fa-solid fa-chart-pie text-base mb-0.5"></i><span>Özet</span></button>
+        <button onclick="switchTab('fields')" id="mob-fields" class="mob-btn flex flex-col items-center p-1 text-slate-500 text-[10px]"><i class="fa-solid fa-map-location-dot text-base mb-0.5"></i><span>Tarla</span></button>
+        <button onclick="switchTab('fertilizer')" id="mob-fertilizer" class="mob-btn flex flex-col items-center p-1 text-slate-500 text-[10px]"><i class="fa-solid fa-seedling text-base mb-0.5"></i><span>Gübre</span></button>
+        <button onclick="switchTab('foliar')" id="mob-foliar" class="mob-btn flex flex-col items-center p-1 text-slate-500 text-[10px]"><i class="fa-solid fa-leaf text-base mb-0.5"></i><span>Yaprak</span></button>
+        <button onclick="switchTab('other')" id="mob-other" class="mob-btn flex flex-col items-center p-1 text-slate-500 text-[10px]"><i class="fa-solid fa-tractor text-base mb-0.5"></i><span>Ekipman</span></button>
+        <button onclick="switchTab('irrigation')" id="mob-irrigation" class="mob-btn flex flex-col items-center p-1 text-slate-500 text-[10px]"><i class="fa-solid fa-droplet text-base mb-0.5"></i><span>Sulama</span></button>
+        <button onclick="switchTab('ai')" id="mob-ai" class="mob-btn flex flex-col items-center p-1 text-slate-500 text-[10px]"><i class="fa-solid fa-robot text-base mb-0.5"></i><span>AI</span></button>
+        <button onclick="switchTab('backup')" id="mob-backup" class="mob-btn flex flex-col items-center p-1 text-[10px] text-tarla-600 font-bold"><i class="fa-solid fa-download text-base mb-0.5"></i><span>İndir</span></button>
+    </nav>
+
+    <!-- Ana İçerik -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-6 pb-24 lg:pb-10">
+
+        <!-- 1. DETAYLI VE GRAFİKLİ ÖZET -->
+        <section id="tab-dashboard" class="tab-content space-y-6 hidden">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                    <h2 class="text-2xl font-extrabold text-tarla-700">Detaylı Tarla &amp; Maliyet Özeti</h2>
+                    <p class="text-xs text-slate-500">Tüm tarlalarınız, harcamalarınız ve işlemlerinizin canlı grafikleri</p>
+                </div>
+                <button onclick="switchTab('fields')" class="bg-gradient-to-r from-tarla-500 to-emerald-600 hover:from-tarla-600 hover:to-emerald-700 text-white px-4 py-2.5 rounded-xl text-xs font-bold shadow-md transition-all">
+                    <i class="fa-solid fa-plus mr-1"></i> Yeni Tarla Ekle
+                </button>
+            </div>
+
+            <!-- Üst İstatistik Kartları -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <div class="bg-gradient-to-br from-emerald-500 to-tarla-600 text-white p-4 rounded-2xl shadow-md">
+                    <div class="flex items-center justify-between">
+                        <p class="text-xs text-emerald-100 font-medium">Toplam Alan</p>
+                        <i class="fa-solid fa-ruler-combined text-emerald-200"></i>
+                    </div>
+                    <p class="text-2xl font-extrabold mt-1.5"><span id="stat-total-area">0</span> <span class="text-xs font-normal">Dekar</span></p>
+                </div>
+                <div class="bg-gradient-to-br from-amber-400 to-gunes-600 text-white p-4 rounded-2xl shadow-md">
+                    <div class="flex items-center justify-between">
+                        <p class="text-xs text-amber-100 font-medium">Tarla Sayısı</p>
+                        <i class="fa-solid fa-map text-amber-100"></i>
+                    </div>
+                    <p class="text-2xl font-extrabold mt-1.5"><span id="stat-total-fields">0</span> <span class="text-xs font-normal">Parsel</span></p>
+                </div>
+                <div class="bg-gradient-to-br from-gok-500 to-blue-600 text-white p-4 rounded-2xl shadow-md">
+                    <div class="flex items-center justify-between">
+                        <p class="text-xs text-sky-100 font-medium">Toplam İşlem</p>
+                        <i class="fa-solid fa-clipboard-check text-sky-200"></i>
+                    </div>
+                    <p class="text-2xl font-extrabold mt-1.5"><span id="stat-total-logs">0</span> <span class="text-xs font-normal">Kayıt</span></p>
+                </div>
+                <div class="bg-gradient-to-br from-rose-500 to-red-600 text-white p-4 rounded-2xl shadow-md">
+                    <div class="flex items-center justify-between">
+                        <p class="text-xs text-rose-100 font-medium">Toplam Maliyet</p>
+                        <i class="fa-solid fa-turkish-lira-sign text-rose-200"></i>
+                    </div>
+                    <p class="text-2xl font-extrabold mt-1.5"><span id="stat-total-cost">0</span> <span class="text-xs font-normal">₺</span></p>
+                </div>
+            </div>
+
+            <!-- Grafik Alanı: Maliyet Dağılımı & Tarla Bazlı Harcama -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+                <!-- Kategori Bazlı Maliyet Grafiği -->
+                <div class="glass-card rounded-2xl border border-emerald-100 shadow-sm p-5">
+                    <h3 class="text-sm font-bold text-slate-800 mb-4 flex items-center gap-2">
+                        <span class="bg-tarla-100 text-tarla-600 p-1.5 rounded-lg"><i class="fa-solid fa-chart-bar"></i></span>
+                        Kategori Bazlı Maliyet Dağılımı
+                    </h3>
+                    <div id="chart-categories" class="space-y-4"><p class="text-xs text-slate-400 text-center py-6">Maliyet grafiği için işlem ekleyin.</p></div>
+                </div>
+
+                <!-- Tarla Bazlı Alan ve Maliyet Grafiği -->
+                <div class="glass-card rounded-2xl border border-amber-100 shadow-sm p-5">
+                    <h3 class="text-sm font-bold text-slate-800 mb-4 flex items-center gap-2">
+                        <span class="bg-gunes-100 text-gunes-600 p-1.5 rounded-lg"><i class="fa-solid fa-layer-group"></i></span>
+                        Tarla Bazlı Harcama Grafiği
+                    </h3>
+                    <div id="chart-fields" class="space-y-4"><p class="text-xs text-slate-400 text-center py-6">Tarla harcama grafiği için veri bekleniyor.</p></div>
+                </div>
+            </div>
+
+            <!-- Tüm Kategoriler Ayrı Başlıklar Altında -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <!-- 1. Kayıtlı Tarlalar Özeti -->
+                <div class="glass-card rounded-2xl border border-emerald-100 shadow-sm p-5">
+                    <div class="flex justify-between items-center mb-3 pb-2 border-b border-slate-100">
+                        <h3 class="text-sm font-bold text-tarla-700"><i class="fa-solid fa-map-location-dot mr-1.5"></i>Tarlalar &amp; Ürünler</h3>
+                        <button onclick="switchTab('fields')" class="text-[11px] text-tarla-600 font-semibold hover:underline">Tümünü Gör</button>
+                    </div>
+                    <div id="summary-fields" class="space-y-2 max-h-56 overflow-y-auto pr-1"><p class="text-xs text-slate-400 text-center py-4">Tarla kaydı yok.</p></div>
+                </div>
+
+                <!-- 2. Normal Gübreleme Özeti -->
+                <div class="glass-card rounded-2xl border border-amber-100 shadow-sm p-5">
+                    <div class="flex justify-between items-center mb-3 pb-2 border-b border-slate-100">
+                        <h3 class="text-sm font-bold text-amber-700"><i class="fa-solid fa-seedling mr-1.5"></i>Normal Gübreleme</h3>
+                        <button onclick="switchTab('fertilizer')" class="text-[11px] text-amber-600 font-semibold hover:underline">Ekle / Gör</button>
+                    </div>
+                    <div id="summary-ferts" class="space-y-2 max-h-56 overflow-y-auto pr-1"><p class="text-xs text-slate-400 text-center py-4">Gübreleme kaydı yok.</p></div>
+                </div>
+
+                <!-- 3. Yaprak Gübresi Özeti -->
+                <div class="glass-card rounded-2xl border border-lime-200 shadow-sm p-5">
+                    <div class="flex justify-between items-center mb-3 pb-2 border-b border-slate-100">
+                        <h3 class="text-sm font-bold text-lime-700"><i class="fa-solid fa-leaf mr-1.5"></i>Yaprak Gübresi</h3>
+                        <button onclick="switchTab('foliar')" class="text-[11px] text-lime-600 font-semibold hover:underline">Ekle / Gör</button>
+                    </div>
+                    <div id="summary-foliars" class="space-y-2 max-h-56 overflow-y-auto pr-1"><p class="text-xs text-slate-400 text-center py-4">Yaprak gübresi kaydı yok.</p></div>
+                </div>
+
+                <!-- 4. Alet / Ekipman İşlemleri Özeti -->
+                <div class="glass-card rounded-2xl border border-sky-100 shadow-sm p-5">
+                    <div class="flex justify-between items-center mb-3 pb-2 border-b border-slate-100">
+                        <h3 class="text-sm font-bold text-gok-600"><i class="fa-solid fa-tractor mr-1.5"></i>Alet &amp; Ekipman İşlemleri</h3>
+                        <button onclick="switchTab('other')" class="text-[11px] text-gok-600 font-semibold hover:underline">Ekle / Gör</button>
+                    </div>
+                    <div id="summary-others" class="space-y-2 max-h-56 overflow-y-auto pr-1"><p class="text-xs text-slate-400 text-center py-4">Ekipman işlemi yok.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. TARLALAR -->
+        <section id="tab-fields" class="tab-content hidden space-y-5">
+            <h2 class="text-2xl font-extrabold text-tarla-700">Tarlalar &amp; Ürünler</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+                <div class="glass-card p-5 rounded-2xl border border-emerald-200 shadow-sm h-fit">
+                    <h3 class="text-base font-bold text-slate-800 mb-3">Yeni Tarla Ekle</h3>
+                    <form id="field-form" class="space-y-3"><div id="edit-bar-field" class="hidden"><div class="flex items-center justify-between text-xs font-bold p-2.5 rounded-xl bg-amber-100 text-amber-800 border border-amber-300"><span><i class="fa-solid fa-pen mr-1"></i>Düzenleme modu</span><button type="button" onclick="cancelEdit()" class="underline">Vazgeç</button></div></div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-600 mb-1">Tarla Adı</label>
+                            <input type="text" id="field-name" required="" placeholder="Örn: Dereboyu Tarlası" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm bg-white focus:ring-2 focus:ring-tarla-500 outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-600 mb-1">Büyüklük (Dekar / Dönüm)</label>
+                            <input type="number" id="field-area" oninput="calcSeed()" required="" min="0.1" step="0.1" placeholder="Örn: 25" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm bg-white focus:ring-2 focus:ring-tarla-500 outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-600 mb-1">Ekili Ürün</label>
+                            <input type="text" id="field-crop" required="" placeholder="Örn: Buğday, Ayçiçeği, Pancar" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm bg-white focus:ring-2 focus:ring-tarla-500 outline-none">
+                        </div>
+                        <div class="grid grid-cols-2 gap-2.5"><div><label class="block text-xs font-semibold text-slate-600 mb-1">Dönüme Tohum (kg)</label><input type="number" id="field-seed-kg" min="0" step="0.01" oninput="calcSeed()" placeholder="Örn: 18" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white outline-none"></div><div><label class="block text-xs font-semibold text-slate-600 mb-1">Kullanılan Ünite</label><input type="number" id="field-units" min="0" step="0.1" placeholder="Pancar vb." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white outline-none"></div></div><div class="flex justify-between text-xs text-slate-600 bg-emerald-50 border border-emerald-200 p-2.5 rounded-xl"><span>Toplam Tohum:</span><strong id="calc-seed-total">0 kg</strong></div>
+                        <button type="submit" class="w-full bg-gradient-to-r from-tarla-500 to-emerald-600 hover:from-tarla-600 hover:to-emerald-700 text-white font-bold py-2.5 rounded-xl text-sm shadow-md transition-all">Tarlayı Kaydet</button>
+                    </form>
+                </div>
+                <div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-3.5" id="fields-list"><div class="col-span-full glass-card p-6 rounded-2xl border border-emerald-100 text-center text-slate-500 text-xs">Henüz tarla eklemediniz.</div></div>
+            </div>
+        </section>
+
+        <!-- 3. NORMAL GÜBRELEME (SABİT FİYAT VE CİNS HAFIZALI) -->
+        <section id="tab-fertilizer" class="tab-content hidden space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-2xl font-extrabold text-amber-700">Normal Gübreleme</h2>
+                <span class="text-[11px] bg-amber-100 text-amber-800 px-3 py-1 rounded-full font-semibold">
+                    <i class="fa-solid fa-thumbtack mr-1"></i> Gübre cinsi ve torba fiyatı siz silene kadar sabit kalır
+                </span>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+                <div class="glass-card p-5 rounded-2xl border border-amber-200 shadow-sm h-fit">
+                    <h3 class="text-base font-bold text-slate-800 mb-3">Gübreleme Ekle</h3>
+                    <form id="fert-form" class="space-y-3"><div id="edit-bar-fert" class="hidden"><div class="flex items-center justify-between text-xs font-bold p-2.5 rounded-xl bg-amber-100 text-amber-800 border border-amber-300"><span><i class="fa-solid fa-pen mr-1"></i>Düzenleme modu</span><button type="button" onclick="cancelEdit()" class="underline">Vazgeç</button></div></div>
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-600 mb-1">Tarih</label>
+                                <input type="date" id="fert-date" required="" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-600 mb-1">Uygulama</label>
+                                <select id="fert-subtype" required class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white outline-none"><option value="Taban">Taban</option><option value="Üst 1">Üst 1</option><option value="Üst 2">Üst 2</option><option value="Üst 3">Üst 3</option></select>
+                            </div>
+                        </div>
+                        <div><div class="flex items-center justify-between mb-1"><label class="block text-xs font-semibold text-slate-600">Tarla Seçin (birden fazla seçilebilir)</label><button type="button" id="fert-select-all" onclick="pickAll('fert')" class="text-[11px] font-bold text-amber-700 hover:underline">Tümünü Seç</button></div><div id="fert-field-checks" class="max-h-40 overflow-y-auto space-y-1.5 p-2.5 rounded-xl border border-slate-200 bg-white"></div></div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-600 mb-1">Gübre Cinsi (Sabit Kalır)</label>
+                            <input type="text" id="fert-name" required="" oninput="saveStickyFertPrefs()" placeholder="Örn: Üre %46, 20.20.0, DAP" class="w-full px-3 py-2 rounded-xl border border-amber-300 text-sm bg-amber-50/40 focus:ring-2 focus:ring-amber-400 outline-none">
+                        </div>
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-600 mb-1">Dönüme Miktar (kg)</label>
+                                <input type="number" id="fert-kg-da" required="" min="0.1" step="0.1" oninput="calcFertCost()" placeholder="Örn: 25" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-600 mb-1">1 Torba (50kg) Fiyatı (₺)</label>
+                                <input type="number" id="fert-bag-price" required="" min="0" step="1" oninput="saveStickyFertPrefs(); calcFertCost();" placeholder="Örn: 850" class="w-full px-3 py-2 rounded-xl border border-amber-300 text-sm bg-amber-50/40 focus:ring-2 focus:ring-amber-400 outline-none">
+                            </div>
+                        </div>
+
+                        <!-- Otomatik Hesaplama Özeti -->
+                        <div class="bg-gradient-to-r from-amber-50 to-yellow-50 border border-amber-200 p-3.5 rounded-xl text-xs space-y-1">
+                            <div class="flex justify-between text-slate-600"><span>Seçili Tarla Alanı:</span> <strong id="calc-area">0 da</strong></div>
+                            <div class="flex justify-between text-slate-600"><span>Toplam Gübre:</span> <strong id="calc-total-kg">0 kg</strong></div>
+                            <div class="flex justify-between text-slate-600"><span>Gereken Torba (50 kg):</span> <strong id="calc-bags">0.0 torba</strong></div>
+                            <div class="flex justify-between text-slate-600"><span>Dönüm Başı Maliyet:</span> <strong id="calc-fert-da">0 ₺/da</strong></div>
+                            <div class="flex justify-between text-amber-800 font-extrabold text-sm pt-1.5 border-t border-amber-200"><span>Toplam Maliyet:</span> <span id="calc-total-cost">0 ₺</span></div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-600 mb-1">Notlar</label>
+                            <input type="text" id="fert-notes" placeholder="İsteğe bağlı not..." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white outline-none">
+                        </div>
+                        <button type="submit" class="w-full bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white font-bold py-2.5 rounded-xl text-sm shadow-md transition-all">Gübrelemeyi Kaydet</button>
+                    </form>
+                </div>
+
+                <div class="lg:col-span-2 glass-card p-5 rounded-2xl border border-amber-100 shadow-sm">
+                    <h3 class="text-base font-bold text-slate-800 mb-3 pb-2 border-b border-slate-100">Gübreleme Geçmişi</h3>
+                    <div id="fert-list" class="space-y-2.5 max-h-[540px] overflow-y-auto"><p class="text-xs text-slate-400 text-center py-6">Kayıt yok.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. YAPRAK GÜBRESİ (SADE, ADIM ADIM VE NET) -->
+        <section id="tab-foliar" class="tab-content hidden space-y-5">
+            <h2 class="text-2xl font-extrabold text-lime-700">Yaprak Gübresi</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+                <div class="glass-card p-5 rounded-2xl border border-lime-200 shadow-sm h-fit">
+                    <h3 class="text-base font-bold text-slate-800 mb-3">Adım Adım Yaprak Gübresi Ekle</h3>
+                    <form id="foliar-form" class="space-y-3"><div id="edit-bar-foliar" class="hidden"><div class="flex items-center justify-between text-xs font-bold p-2.5 rounded-xl bg-amber-100 text-amber-800 border border-amber-300"><span><i class="fa-solid fa-pen mr-1"></i>Düzenleme modu</span><button type="button" onclick="cancelEdit()" class="underline">Vazgeç</button></div></div>
+                        <div><div class="flex items-center justify-between mb-1"><label class="block text-xs font-semibold text-slate-600">Tarla Seçin (birden fazla seçilebilir)</label><button type="button" id="foliar-select-all" onclick="pickAll('foliar')" class="text-[11px] font-bold text-lime-700 hover:underline">Tümünü Seç</button></div><div id="foliar-field-checks" class="max-h-40 overflow-y-auto space-y-1.5 p-2.5 rounded-xl border border-slate-200 bg-white"></div></div>
+                        <div><label class="block text-xs font-semibold text-slate-600 mb-1">Uygulama Tarihi</label><input type="date" id="foliar-date" required class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white outline-none"></div>
+                        <div class="p-3 rounded-xl border border-lime-300 bg-lime-50/40 space-y-2">
+                            <div class="flex items-center justify-between"><span class="text-xs font-bold text-lime-800">Kendi Karışımım <span class="font-normal text-slate-500">(kendim karıştırıyorum)</span></span><button type="button" onclick="addProd('mix')" class="text-[11px] font-bold text-lime-700 hover:underline">+ Ürün Ekle</button></div>
+                            <div id="prod-mix" class="space-y-2"></div>
+                        </div>
+                        <div class="p-3 rounded-xl border border-emerald-300 bg-emerald-50/40 space-y-2">
+                            <div class="flex items-center justify-between"><span class="text-xs font-bold text-emerald-800">Dışarıdan Alınan Besleyiciler <span class="font-normal text-slate-500">(hazır, ayrı ürünler)</span></span><button type="button" onclick="addProd('ext')" class="text-[11px] font-bold text-emerald-700 hover:underline">+ Ürün Ekle</button></div>
+                            <div id="prod-ext" class="space-y-2"></div>
+                        </div>
+                        <div class="bg-gradient-to-r from-lime-50 to-emerald-50 border border-lime-200 p-3.5 rounded-xl text-xs space-y-1">
+                            <div class="flex justify-between text-slate-600"><span>Seçili Tarla Alanı:</span> <strong id="calc-foliar-area">0 da</strong></div>
+                            <div class="flex justify-between text-slate-600"><span>Ürün Sayısı:</span> <strong id="calc-foliar-total">0</strong></div>
+                            <div class="flex justify-between text-slate-600"><span>Gereken Bidon / Ambalaj:</span> <strong id="calc-foliar-packs">0.0 adet</strong></div>
+                            <div class="flex justify-between text-slate-600"><span>Dönüm Başı Maliyet:</span> <strong id="calc-foliar-da">0 ₺/da</strong></div>
+                            <div class="flex justify-between text-lime-800 font-extrabold text-sm pt-1.5 border-t border-lime-200"><span>Toplam Maliyet:</span> <span id="calc-foliar-cost">0 ₺</span></div>
+                        </div>
+                        <div><label class="block text-xs font-semibold text-slate-600 mb-1">Notlar (İsteğe Bağlı)</label><input type="text" id="foliar-notes" placeholder="Örn: 200L su ile atıldı..." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white outline-none"></div>
+                        <button type="submit" class="w-full bg-gradient-to-r from-lime-500 to-tarla-600 hover:from-lime-600 hover:to-tarla-700 text-white font-bold py-2.5 rounded-xl text-sm shadow-md transition-all">Yaprak Gübresini Kaydet</button>
+                    </form>
+                </div>
+                <div class="lg:col-span-2 glass-card p-5 rounded-2xl border border-lime-100 shadow-sm">
+                    <h3 class="text-base font-bold text-slate-800 mb-3 pb-2 border-b border-slate-100">Yaprak Gübresi Geçmişi</h3>
+                    <div id="foliar-list" class="space-y-2.5 max-h-[540px] overflow-y-auto"><p class="text-xs text-slate-400 text-center py-6">Kayıt yok.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. ALET / EKİPMAN İŞLEMLERİ -->
+        <section id="tab-other" class="tab-content hidden space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-2xl font-extrabold text-gok-600">Alet &amp; Ekipman İşlemleri</h2>
+                <span class="text-[11px] bg-sky-100 text-sky-800 px-3 py-1 rounded-full font-semibold">
+                    <i class="fa-solid fa-gas-pump mr-1"></i> Yakıt tüketimi, depo ve mazot fiyatı sabit kalır
+                </span>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+                <div class="glass-card p-5 rounded-2xl border border-sky-200 shadow-sm h-fit">
+                    <h3 class="text-base font-bold text-slate-800 mb-3">Ekipman İşlemi Ekle</h3>
+                    <form id="other-form" class="space-y-3"><div id="edit-bar-other" class="hidden"><div class="flex items-center justify-between text-xs font-bold p-2.5 rounded-xl bg-amber-100 text-amber-800 border border-amber-300"><span><i class="fa-solid fa-pen mr-1"></i>Düzenleme modu</span><button type="button" onclick="cancelEdit()" class="underline">Vazgeç</button></div></div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-600 mb-1">Tarih</label>
+                            <input type="date" id="other-date" required="" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 text-sm bg-white outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-600 mb-1">Alet / Ekipman Seçimi</label>
+                            <select id="other-type" required="" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 text-sm bg-white outline-none">
+                                <option value="Pulluk / Sürüm">Pulluk / Sürüm</option>
+                                <option value="Çizer">Çizer</option>
+                                <option value="Kazayağı">Kazayağı</option>
+                                <option value="Diskaro / Tırmık">Diskaro / Tırmık</option>
+                                <option value="Mibzer / Ekim">Mibzer / Ekim</option>
+                                <option value="Gübre Serpme Makinesi">Gübre Serpme Makinesi</option>
+                                <option value="İlaçlama Makinesi / Holder">İlaçlama Makinesi / Holder</option>
+                                <option value="Sulama Sistemi">Sulama Sistemi</option>
+                                <option value="Çapa Makinesi">Çapa Makinesi</option>
+                                <option value="Biçerdöver / Hasat">Biçerdöver / Hasat</option>
+                                <option value="Diğer">Diğer</option>
+                            </select>
+                        </div>
+                        <div><div class="flex items-center justify-between mb-1"><label class="block text-xs font-semibold text-slate-600">Tarla Seçin (birden fazla seçilebilir)</label><button type="button" id="other-select-all" onclick="pickAll('other')" class="text-[11px] font-bold text-sky-700 hover:underline">Tümünü Seç</button></div><div id="other-field-checks" class="max-h-40 overflow-y-auto space-y-1.5 p-2.5 rounded-xl border border-slate-200 bg-white"></div></div>
+
+                        <!-- Sabit Traktör Yakıt Bilgileri -->
+                        <div class="grid grid-cols-3 gap-2">
+                            <div>
+                                <label class="block text-[11px] font-semibold text-slate-600 mb-1">Ort. Yakıt (L/da)</label>
+                                <input type="number" id="tractor-fuel-avg" min="0" step="0.1" oninput="saveStickyFuelPrefs(); calcFuelCost();" placeholder="Örn: 1.5" class="w-full px-2.5 py-2 rounded-xl border border-sky-300 text-xs bg-sky-50/40 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-semibold text-slate-600 mb-1">Depo (L)</label>
+                                <input type="number" id="tractor-tank-cap" min="0" step="1" oninput="saveStickyFuelPrefs(); calcFuelCost();" placeholder="Örn: 120" class="w-full px-2.5 py-2 rounded-xl border border-sky-300 text-xs bg-sky-50/40 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-semibold text-slate-600 mb-1">Mazot (₺/L)</label>
+                                <input type="number" id="tractor-fuel-price" min="0" step="0.1" oninput="saveStickyFuelPrefs(); calcFuelCost();" placeholder="Örn: 44" class="w-full px-2.5 py-2 rounded-xl border border-sky-300 text-xs bg-sky-50/40 outline-none">
+                            </div>
+                        </div>
+
+                        <!-- Otomatik Yakıt Hesaplama Özeti -->
+                        <div class="bg-gradient-to-r from-sky-50 to-blue-50 border border-sky-200 p-3 rounded-xl text-xs space-y-1">
+                            <div class="flex justify-between text-slate-600"><span>Toplam Harcanan Mazot:</span> <strong id="calc-fuel-liters">0.0 L</strong></div>
+                            <div class="flex justify-between text-slate-600"><span>Depo Dolum Oranı:</span> <strong id="calc-fuel-tanks">0.00 depo</strong></div>
+                            <div class="flex justify-between text-sky-800 font-extrabold text-sm pt-1 border-t border-sky-200"><span>Hesaplanan Yakıt Maliyeti:</span> <span id="calc-fuel-cost">0 ₺</span></div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-600 mb-1">Toplam İşlem Maliyeti (₺)</label>
+                            <input type="number" id="other-cost" oninput="calcOtherDa()" min="0" value="0" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 text-sm bg-white outline-none"><p id="other-da" class="text-[11px] text-slate-500 mt-1"></p>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-600 mb-1">Notlar / Açıklama</label>
+                            <input type="text" id="other-material" placeholder="Örn: Mazot gideri, ilaç adı, tohum çeşidi..." class="w-full px-3 py-2.5 rounded-xl border border-slate-200 text-sm bg-white outline-none">
+                        </div>
+                        <button type="submit" class="w-full bg-gradient-to-r from-gok-500 to-blue-600 hover:from-gok-600 hover:to-blue-700 text-white font-bold py-2.5 rounded-xl text-sm shadow-md transition-all">İşlemi Kaydet</button>
+                    </form>
+                </div>
+                <div class="lg:col-span-2 glass-card p-5 rounded-2xl border border-sky-100 shadow-sm">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3 pb-2 border-b border-slate-100">
+                        <h3 class="text-base font-bold text-slate-800">Ekipman İşlem Geçmişi</h3>
+                        <select id="other-filter" onchange="renderOthers()" class="px-3 py-1.5 rounded-xl border border-sky-200 text-xs bg-sky-50 font-medium text-sky-800 outline-none">
+                            <option value="ALL">Tüm Alet / Ekipmanlar</option>
+                            <option value="Pulluk / Sürüm">Pulluk / Sürüm</option>
+                            <option value="Çizer">Çizer</option>
+                            <option value="Kazayağı">Kazayağı</option>
+                            <option value="Diskaro / Tırmık">Diskaro / Tırmık</option>
+                            <option value="Mibzer / Ekim">Mibzer / Ekim</option>
+                            <option value="Gübre Serpme Makinesi">Gübre Serpme Makinesi</option>
+                            <option value="İlaçlama Makinesi / Holder">İlaçlama Makinesi / Holder</option>
+                            <option value="Sulama Sistemi">Sulama Sistemi</option>
+                            <option value="Çapa Makinesi">Çapa Makinesi</option>
+                            <option value="Biçerdöver / Hasat">Biçerdöver / Hasat</option>
+                            <option value="Diğer">Diğer</option>
+                        </select>
+                    </div>
+                    <div id="other-list" class="space-y-2.5 max-h-[540px] overflow-y-auto"><p class="text-xs text-slate-400 text-center py-6">Kayıt yok.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SULAMA -->
+        <section id="tab-irrigation" class="tab-content hidden space-y-5">
+            <h2 class="text-2xl font-extrabold text-cyan-700">Sulama</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+                <div class="glass-card p-5 rounded-2xl border border-cyan-200 shadow-sm h-fit">
+                    <h3 class="text-base font-bold text-slate-800 mb-3">Sulama Ekle</h3>
+                    <form id="irr-form" class="space-y-3"><div id="edit-bar-irr" class="hidden"><div class="flex items-center justify-between text-xs font-bold p-2.5 rounded-xl bg-amber-100 text-amber-800 border border-amber-300"><span><i class="fa-solid fa-pen mr-1"></i>Düzenleme modu</span><button type="button" onclick="cancelEdit()" class="underline">Vazgeç</button></div></div>
+                        <div class="grid grid-cols-2 gap-2.5"><div><label class="block text-xs font-semibold text-slate-600 mb-1">Başlangıç Tarihi</label><input type="date" id="irr-date" onchange="calcIrrCost()" required class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white outline-none"></div><div><label class="block text-xs font-semibold text-slate-600 mb-1">Başlangıç Saati</label><input type="time" id="irr-time" onchange="calcIrrCost()" required class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white outline-none"></div><div><label class="block text-xs font-semibold text-slate-600 mb-1">Bitiş Tarihi</label><input type="date" id="irr-end-date" onchange="calcIrrCost()" required class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white outline-none"></div><div><label class="block text-xs font-semibold text-slate-600 mb-1">Bitiş Saati</label><input type="time" id="irr-end-time" onchange="calcIrrCost()" required class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white outline-none"></div></div>
+                        <div><div class="flex items-center justify-between mb-1"><label class="block text-xs font-semibold text-slate-600">Tarla Seçin (birden fazla seçilebilir)</label><button type="button" id="irr-select-all" onclick="pickAll('irr')" class="text-[11px] font-bold text-cyan-700 hover:underline">Tümünü Seç</button></div><div id="irr-field-checks" class="max-h-40 overflow-y-auto space-y-1.5 p-2.5 rounded-xl border border-slate-200 bg-white"></div></div>
+                        <div><label class="block text-xs font-semibold text-slate-600 mb-1">Suyun Saatlik Ücreti (₺/saat)</label><input type="number" id="irr-hour-price" min="0" step="0.01" oninput="calcIrrCost()" placeholder="Örn: 150 (boşsa su ücreti yok)" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white outline-none"></div>
+                        <label class="flex items-center gap-2 text-xs font-semibold text-slate-700 cursor-pointer"><input type="checkbox" id="irr-has-fert" class="accent-cyan-600" onchange="toggleIrrFert()"> Sulama ile gübre atıldı</label>
+                        <div id="irr-fert-box" class="hidden space-y-3 p-3 rounded-xl border border-cyan-200 bg-cyan-50/40">
+                            <div><label class="block text-xs font-semibold text-slate-600 mb-1">Gübre Adı</label><input type="text" id="irr-fert-name" placeholder="Örn: Üre %46, 20.20.0" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white outline-none"></div>
+                            <div class="grid grid-cols-2 gap-2.5">
+                                <div><label class="block text-xs font-semibold text-slate-600 mb-1">Atılan Torba (her tarla için)</label><input type="number" id="irr-bags" min="0" step="0.1" oninput="calcIrrCost()" placeholder="Örn: 4" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white outline-none"></div>
+                                <div><label class="block text-xs font-semibold text-slate-600 mb-1">1 Torba Fiyatı (₺)</label><input type="number" id="irr-bag-price" min="0" step="1" oninput="calcIrrCost()" placeholder="Örn: 850" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white outline-none"></div>
+                            </div>
+                            <p class="text-[11px] text-slate-500">Birden fazla tarla seçilirse girilen süre, ücret ve torba her tarla için aynen uygulanır (bölünmez).</p>
+                            <div class="flex justify-between text-cyan-800 font-extrabold text-sm pt-1.5 border-t border-cyan-200"><span>Gübre Maliyeti:</span><span id="calc-irr-cost">0 ₺</span></div>
+                        </div>
+                        <div class="bg-cyan-50 border border-cyan-200 p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between text-slate-600"><span>Sulama Süresi:</span><strong id="calc-irr-hours">0 saat</strong></div><div class="flex justify-between text-slate-600"><span>Su Maliyeti:</span><strong id="calc-irr-water">0 ₺</strong></div><div class="flex justify-between text-cyan-800 font-extrabold text-sm pt-1.5 border-t border-cyan-200"><span>Tarla Başı Toplam (Su + Gübre):</span><span id="calc-irr-total">0 ₺</span></div><div class="flex justify-between text-slate-600"><span>Dönüm Başı Maliyet:</span><strong id="calc-irr-da">-</strong></div><div id="calc-irr-all-row" class="hidden"><div class="flex justify-between text-sky-800 font-bold"><span id="calc-irr-all-label"></span><span id="calc-irr-all"></span></div></div></div>
+                        <div><label class="block text-xs font-semibold text-slate-600 mb-1">Notlar</label><input type="text" id="irr-notes" placeholder="İsteğe bağlı not..." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white outline-none"></div>
+                        <button type="submit" class="w-full bg-gradient-to-r from-cyan-500 to-sky-600 hover:from-cyan-600 hover:to-sky-700 text-white font-bold py-2.5 rounded-xl text-sm shadow-md transition-all">Sulamayı Kaydet</button>
+                    </form>
+                </div>
+                <div class="lg:col-span-2 glass-card p-5 rounded-2xl border border-cyan-100 shadow-sm">
+                    <h3 class="text-base font-bold text-slate-800 mb-3 pb-2 border-b border-slate-100">Sulama Geçmişi</h3>
+                    <div id="irr-list" class="space-y-2.5 max-h-[540px] overflow-y-auto"><p class="text-xs text-slate-400 text-center py-6">Kayıt yok.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. YAPAY ZEKA -->
+        <section id="tab-ai" class="tab-content hidden space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-2xl font-extrabold text-tarla-700">Yapay Zeka Danışmanı</h2>
+                <button onclick="analyzeMyData()" class="bg-gradient-to-r from-gunes-400 to-amber-500 hover:from-gunes-500 hover:to-amber-600 text-tarla-700 font-extrabold px-4 py-2 rounded-xl text-xs shadow-md transition-all">
+                    <i class="fa-solid fa-wand-magic-sparkles mr-1"></i> Kayıtlı Verilerimi Analiz Et
+                </button>
+            </div>
+
+            <div class="glass-card rounded-2xl border border-emerald-200 shadow-sm flex flex-col h-[480px]">
+                <div id="chat-messages" class="flex-1 p-4 overflow-y-auto space-y-3 bg-emerald-50/30">
+                    <div class="flex items-start gap-2.5">
+                        <div class="bg-tarla-600 text-white p-2.5 rounded-xl text-xs shadow-sm"><i class="fa-solid fa-robot"></i></div>
+                        <div class="bg-white border border-emerald-100 p-3.5 rounded-2xl rounded-tl-none text-sm text-slate-700 max-w-[85%] shadow-sm">
+                            Merhaba! Ben Açık AI Tarla Danışmanıyım. Tarımsal sorularınızı sorabilir veya <strong>"Kayıtlı Verilerimi Analiz Et"</strong> butonuna basarak öneri alabilirsiniz.
+                        </div>
+                    </div>
+                </div>
+                <form id="chat-form" class="p-3 bg-white border-t border-emerald-100 rounded-b-2xl flex gap-2">
+                    <input type="text" id="chat-input" required="" placeholder="Sorunuzu yazın..." class="flex-1 px-4 py-2.5 rounded-xl border border-slate-200 text-sm bg-slate-50 focus:bg-white outline-none">
+                    <button type="submit" class="bg-tarla-600 hover:bg-tarla-700 text-white px-5 py-2.5 rounded-xl text-sm font-bold shadow-sm">Gönder</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- 7. İNDİR / YEDEKLE -->
+        <section id="tab-backup" class="tab-content space-y-5">
+            <div id="sync-card" class="glass-card p-5 rounded-2xl border border-sky-200 shadow-sm"></div>
+            <h2 class="text-2xl font-extrabold text-tarla-700">Uygulamayı İndir &amp; Yedekle</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="glass-card p-5 rounded-2xl border border-emerald-200 shadow-sm">
+                    <h3 class="text-base font-bold text-slate-800 mb-1.5">Uygulamayı Cihaza İndir (.html)</h3>
+                    <p class="text-xs text-slate-500 mb-4">Tek dosya olarak indirip internetsiz de kullanabilirsiniz.</p>
+                    <button onclick="downloadAppHTML()" class="w-full bg-gradient-to-r from-tarla-500 to-emerald-600 hover:from-tarla-600 hover:to-emerald-700 text-white font-bold py-2.5 rounded-xl text-sm shadow-sm"><i class="fa-solid fa-download mr-1"></i> Uygulamayı İndir (.html)</button>
+                </div>
+                <div class="glass-card p-5 rounded-2xl border border-lime-200 shadow-sm">
+                    <h3 class="text-base font-bold text-slate-800 mb-1.5">Excel / CSV Olarak Aktar</h3>
+                    <p class="text-xs text-slate-500 mb-4">Tüm kayıtlarınızı tablo olarak cihazınıza indirin.</p>
+                    <button onclick="exportCSV()" class="w-full bg-gradient-to-r from-lime-500 to-green-600 hover:from-lime-600 hover:to-green-700 text-white font-bold py-2.5 rounded-xl text-sm shadow-sm"><i class="fa-solid fa-table mr-1"></i> Excel / CSV İndir</button>
+                </div>
+                <div class="glass-card p-5 rounded-2xl border border-sky-200 shadow-sm md:col-span-2">
+                    <h3 class="text-base font-bold text-slate-800 mb-2">JSON Yedekleme &amp; Geri Yükleme</h3>
+                    <div class="flex flex-wrap gap-2.5 mt-3">
+                        <button onclick="exportJSON()" class="bg-gok-500 hover:bg-gok-600 text-white font-bold py-2 px-4 rounded-xl text-xs shadow-sm"><i class="fa-solid fa-file-export mr-1"></i> Yedek İndir (.json)</button>
+                        <label class="cursor-pointer bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold py-2 px-4 rounded-xl text-xs border border-slate-200">
+                            <i class="fa-solid fa-file-import mr-1"></i> Yedek Yükle (.json)
+                            <input type="file" id="import-json" accept=".json" class="hidden" onchange="importJSON(event)">
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+    <script>
+        const KEY_FIELDS = 'tarla_v4_fields';
+        const KEY_FERTS = 'tarla_v4_ferts';
+        const KEY_FOLIAR = 'tarla_v4_foliar';
+        const KEY_OTHER = 'tarla_v4_other';
+        const KEY_STICKY_FERT = 'tarla_v4_sticky_fert';
+        const KEY_STICKY_FUEL = 'tarla_v4_sticky_fuel';
+
+        let fields = JSON.parse(localStorage.getItem(KEY_FIELDS)) || [];
+        let ferts = JSON.parse(localStorage.getItem(KEY_FERTS)) || [];
+        let foliars = JSON.parse(localStorage.getItem(KEY_FOLIAR)) || [];
+        let others = JSON.parse(localStorage.getItem(KEY_OTHER)) || [];
+        const KEY_IRR = 'tarla_v4_irrigation';
+        let irrigations = JSON.parse(localStorage.getItem(KEY_IRR)) || [];
+        let openField = null;
+        let editing = { type: null, id: null };
+        const FORMS = { field: 'field-form', fert: 'fert-form', foliar: 'foliar-form', other: 'other-form', irr: 'irr-form' };
+        const DOSE_F = { cc: 0.001, ml: 0.001, L: 1, Kg: 1 };
+        const sel = { fert: new Set(), irr: new Set(), foliar: new Set(), other: new Set() };
+        const KINDS = {
+            fert: { name: 'Gübreleme', cls: 'border-amber-200 bg-amber-50/40 text-amber-800' },
+            foliar: { name: 'Yaprak Gübresi', cls: 'border-lime-200 bg-lime-50/40 text-lime-800' },
+            other: { name: 'Ekipman', cls: 'border-sky-200 bg-sky-50/40 text-sky-800' },
+            irr: { name: 'Sulama', cls: 'border-cyan-200 bg-cyan-50/40 text-cyan-800' }
+        };
+
+        // Sabit kalan gübre cinsi ve torba fiyatı
+        function saveStickyFertPrefs() {
+            const prefs = {
+                name: document.getElementById('fert-name').value,
+                bagPrice: document.getElementById('fert-bag-price').value
+            };
+            localStorage.setItem(KEY_STICKY_FERT, JSON.stringify(prefs));
+        }
+
+        function loadStickyFertPrefs() {
+            const saved = JSON.parse(localStorage.getItem(KEY_STICKY_FERT));
+            if (saved) {
+                if (saved.name !== undefined) document.getElementById('fert-name').value = saved.name;
+                if (saved.bagPrice !== undefined) document.getElementById('fert-bag-price').value = saved.bagPrice;
+            }
+        }
+
+        // Sabit kalan traktör yakıt, depo ve mazot fiyatı
+        function saveStickyFuelPrefs() {
+            const prefs = {
+                avg: document.getElementById('tractor-fuel-avg').value,
+                tank: document.getElementById('tractor-tank-cap').value,
+                price: document.getElementById('tractor-fuel-price').value
+            };
+            localStorage.setItem(KEY_STICKY_FUEL, JSON.stringify(prefs));
+        }
+
+        function loadStickyFuelPrefs() {
+            const saved = JSON.parse(localStorage.getItem(KEY_STICKY_FUEL));
+            if (saved) {
+                if (saved.avg !== undefined) document.getElementById('tractor-fuel-avg').value = saved.avg;
+                if (saved.tank !== undefined) document.getElementById('tractor-tank-cap').value = saved.tank;
+                if (saved.price !== undefined) document.getElementById('tractor-fuel-price').value = saved.price;
+            }
+        }
+
+        function saveAll() {
+            localStorage.setItem(KEY_FIELDS, JSON.stringify(fields));
+            localStorage.setItem(KEY_FERTS, JSON.stringify(ferts));
+            localStorage.setItem(KEY_FOLIAR, JSON.stringify(foliars));
+            localStorage.setItem(KEY_OTHER, JSON.stringify(others));
+            localStorage.setItem(KEY_IRR, JSON.stringify(irrigations));
+            scheduleSync();
+            updateAllViews();
+        }
+
+        function switchTab(tabName) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+            document.getElementById(`tab-${tabName}`).classList.remove('hidden');
+
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('tab-active');
+                btn.classList.add('text-white/90', 'hover:bg-white/15');
+            });
+            const activeNav = document.getElementById(`nav-${tabName}`);
+            if (activeNav) {
+                activeNav.classList.add('tab-active');
+                activeNav.classList.remove('text-white/90', 'hover:bg-white/15');
+            }
+
+            document.querySelectorAll('.mob-btn').forEach(btn => {
+                btn.classList.remove('text-tarla-600', 'font-bold');
+                btn.classList.add('text-slate-500');
+            });
+            const activeMob = document.getElementById(`mob-${tabName}`);
+            if (activeMob) {
+                activeMob.classList.add('text-tarla-600', 'font-bold');
+                activeMob.classList.remove('text-slate-500');
+            }
+        }
+
+        function showToast(message, type = 'success') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            const bgColor = type === 'success' ? 'bg-tarla-600' : type === 'error' ? 'bg-rose-600' : 'bg-gok-600';
+            toast.className = `${bgColor} text-white px-4 py-3 rounded-xl shadow-lg text-xs font-bold pointer-events-auto transition-all`;
+            toast.textContent = message;
+            container.appendChild(toast);
+            setTimeout(() => toast.remove(), 3000);
+        }
+
+        // Otomatik Gübre Maliyeti Hesaplama
+        function calcFertCost() {
+            const area = selArea('fert');
+            const kgDa = parseFloat(document.getElementById('fert-kg-da').value) || 0;
+            const bagPrice = parseFloat(document.getElementById('fert-bag-price').value) || 0;
+
+            const totalKg = area * kgDa;
+            const bags = totalKg / 50;
+            const totalCost = bags * bagPrice;
+
+            document.getElementById('calc-area').textContent = `${area} da`;
+            document.getElementById('calc-total-kg').textContent = `${totalKg.toLocaleString('tr-TR')} kg`;
+            document.getElementById('calc-bags').textContent = `${bags.toFixed(1)} torba`;
+            document.getElementById('calc-total-cost').textContent = `${Math.round(totalCost).toLocaleString('tr-TR')} ₺`;
+            document.getElementById('calc-fert-da').textContent = `${(kgDa * bagPrice / 50).toLocaleString('tr-TR', { maximumFractionDigits: 2 })} ₺/da`;
+
+            return { totalKg, bags, totalCost: Math.round(totalCost) };
+        }
+
+        // Otomatik Yaprak Gübresi Maliyeti Hesaplama
+        function readProds(area) {
+            return [...document.querySelectorAll('#foliar-form .prod-row')].map(r => {
+                const g = c => r.querySelector(c).value;
+                const dose = parseFloat(g('.p-dose')) || 0, size = parseFloat(g('.p-size')) || 0, price = parseFloat(g('.p-price')) || 0, du = g('.p-dunit');
+                const total = area * dose * DOSE_F[du], packs = size > 0 ? total / size : 0;
+                return { kind: r.dataset.kind, name: g('.p-name').trim(), dose, doseUnit: du, packUnit: g('.p-punit'), packSize: size, packPrice: price, totalAmount: +total.toFixed(2), packs: +packs.toFixed(1), cost: Math.round(packs * price) };
+            });
+        }
+        function calcFoliarCost() {
+            const area = selArea('foliar'), items = readProds(area);
+            const cost = items.reduce((s, i) => s + i.cost, 0), packs = items.reduce((s, i) => s + i.packs, 0);
+            document.getElementById('calc-foliar-area').textContent = `${area} da`;
+            document.getElementById('calc-foliar-total').textContent = items.length;
+            document.getElementById('calc-foliar-packs').textContent = `${packs.toFixed(1)} adet`;
+            document.getElementById('calc-foliar-cost').textContent = `${cost.toLocaleString('tr-TR')} ₺`;
+            const perDa = [...document.querySelectorAll('#foliar-form .prod-row')].reduce((s, r) => { const g = c => parseFloat(r.querySelector(c).value) || 0, size = g('.p-size'); return s + (size > 0 ? g('.p-dose') * DOSE_F[r.querySelector('.p-dunit').value] / size * g('.p-price') : 0); }, 0);
+            document.getElementById('calc-foliar-da').textContent = `${perDa.toLocaleString('tr-TR', { maximumFractionDigits: 2 })} ₺/da`;
+            return { items, cost, packs };
+        }
+
+        // Otomatik Yakıt Maliyeti Hesaplama
+        function calcFuelCost() {
+            const area = selArea('other');
+            const avg = parseFloat(document.getElementById('tractor-fuel-avg').value) || 0;
+            const tank = parseFloat(document.getElementById('tractor-tank-cap').value) || 0;
+            const price = parseFloat(document.getElementById('tractor-fuel-price').value) || 0;
+
+            const totalLiters = area * avg;
+            const tanks = tank > 0 ? (totalLiters / tank) : 0;
+            const fuelCost = Math.round(totalLiters * price);
+
+            document.getElementById('calc-fuel-liters').textContent = `${totalLiters.toFixed(1)} L`;
+            document.getElementById('calc-fuel-tanks').textContent = `${tanks.toFixed(2)} depo`;
+            document.getElementById('calc-fuel-cost').textContent = `${fuelCost.toLocaleString('tr-TR')} ₺`;
+            document.getElementById('other-cost').value = fuelCost;
+            calcOtherDa();
+        }
+
+        function updateAllViews() {
+            renderDashboard();
+            renderFields();
+            populateFieldSelects();
+            calcFertCost();
+            calcFoliarCost();
+            calcFuelCost();
+            renderFerts();
+            renderFoliars();
+            renderOthers();
+            calcIrrCost();
+            renderIrrigations();
+        }
+
+        function renderDashboard() {
+            const totalArea = fields.reduce((s, f) => s + Number(f.area), 0);
+            const totalLogs = ferts.length + foliars.length + others.length + irrigations.length;
+            const fertCost = ferts.reduce((s, x) => s + Number(x.cost || 0), 0);
+            const foliarCost = foliars.reduce((s, x) => s + Number(x.cost || 0), 0);
+            const otherCost = others.reduce((s, x) => s + Number(x.cost || 0), 0);
+            const irrCost = irrigations.reduce((s, x) => s + Number(x.cost || 0), 0);
+            const totalCost = fertCost + foliarCost + otherCost + irrCost;
+
+            document.getElementById('stat-total-area').textContent = totalArea.toLocaleString('tr-TR');
+            document.getElementById('stat-total-fields').textContent = fields.length;
+            document.getElementById('stat-total-logs').textContent = totalLogs;
+            document.getElementById('stat-total-cost').textContent = totalCost.toLocaleString('tr-TR');
+
+            // 1. Kategori Bazlı Grafik
+            const catChart = document.getElementById('chart-categories');
+            if (totalCost === 0) {
+                catChart.innerHTML = `<p class="text-xs text-slate-400 text-center py-6">Maliyet grafiği için işlem ekleyin.</p>`;
+            } else {
+                const cats = [
+                    { label: 'Normal Gübreleme', val: fertCost, color: 'bg-amber-500' },
+                    { label: 'Yaprak Gübresi', val: foliarCost, color: 'bg-lime-500' },
+                    { label: 'Alet / Ekipman', val: otherCost, color: 'bg-gok-500' },
+                    { label: 'Sulama (Su + Gübre)', val: irrCost, color: 'bg-cyan-500' }
+                ];
+                catChart.innerHTML = cats.map(c => {
+                    const pct = Math.round((c.val / totalCost) * 100);
+                    return `
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold mb-1">
+                                <span class="text-slate-700">${c.label}</span>
+                                <span class="text-slate-900">${c.val.toLocaleString('tr-TR')} ₺ (${pct}%)</span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-3 overflow-hidden">
+                                <div class="${c.color} h-3 rounded-full progress-bar" style="width: ${pct}%"></div>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            // 2. Tarla Bazlı Harcama Grafiği
+            const fieldChart = document.getElementById('chart-fields');
+            if (fields.length === 0 || totalCost === 0) {
+                fieldChart.innerHTML = `<p class="text-xs text-slate-400 text-center py-6">Tarla harcama grafiği için veri bekleniyor.</p>`;
+            } else {
+                fieldChart.innerHTML = fields.map(f => {
+                    const fCost = [...ferts, ...foliars, ...others, ...irrigations]
+                        .filter(x => x.fieldId === f.id)
+                        .reduce((s, x) => s + Number(x.cost || 0), 0);
+                    const pct = totalCost > 0 ? Math.round((fCost / totalCost) * 100) : 0;
+                    return `
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold mb-1">
+                                <span class="text-slate-700">${escapeHtml(f.name)} (${f.area} da)</span>
+                                <span class="text-tarla-700">${fCost.toLocaleString('tr-TR')} ₺${daTxt(fCost, f) ? ` • ${daTxt(fCost, f)}` : ''} (${pct}%)</span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-3 overflow-hidden">
+                                <div class="bg-tarla-500 h-3 rounded-full progress-bar" style="width: ${pct}%"></div>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            // 3. Ayrı Başlıklar Altında Tüm Bilgiler
+            const getF = id => fields.find(f => f.id === id)?.name || 'Tarla';
+
+            document.getElementById('summary-fields').innerHTML = fields.length === 0
+                ? `<p class="text-xs text-slate-400 text-center py-4">Tarla kaydı yok.</p>`
+                : fields.map(f => `
+                    <div class="flex justify-between items-center p-2.5 rounded-xl bg-emerald-50/70 border border-emerald-100 text-xs">
+                        <span class="font-bold text-tarla-700">${escapeHtml(f.name)}</span>
+                        <span class="text-slate-600 font-medium">${escapeHtml(f.crop)} • <strong>${f.area} da</strong></span>
+                    </div>
+                `).join('');
+
+            document.getElementById('summary-ferts').innerHTML = ferts.length === 0
+                ? `<p class="text-xs text-slate-400 text-center py-4">Gübreleme kaydı yok.</p>`
+                : [...ferts].sort((a,b) => new Date(b.date) - new Date(a.date)).map(x => `
+                    <div class="flex justify-between items-center p-2.5 rounded-xl bg-amber-50/70 border border-amber-100 text-xs">
+                        <div>
+                            <span class="font-bold text-amber-800">${escapeHtml(x.name)}</span>
+                            <span class="text-slate-500 block text-[11px]">${getF(x.fieldId)} • ${x.bags} torba • ${formatDate(x.date)}</span>
+                        </div>
+                        <span class="font-bold text-amber-700">${Number(x.cost).toLocaleString('tr-TR')} ₺</span>
+                    </div>
+                `).join('');
+
+            document.getElementById('summary-foliars').innerHTML = foliars.length === 0
+                ? `<p class="text-xs text-slate-400 text-center py-4">Yaprak gübresi kaydı yok.</p>`
+                : [...foliars].sort((a,b) => new Date(b.date) - new Date(a.date)).map(x => `
+                    <div class="flex justify-between items-center p-2.5 rounded-xl bg-lime-50/70 border border-lime-200 text-xs">
+                        <div>
+                            <span class="font-bold text-lime-800">${escapeHtml(x.name)}</span>
+                            <span class="text-slate-500 block text-[11px]">${getF(x.fieldId)} • ${x.packs} adet • ${formatDate(x.date)}</span>
+                        </div>
+                        <span class="font-bold text-lime-700">${Number(x.cost).toLocaleString('tr-TR')} ₺</span>
+                    </div>
+                `).join('');
+
+            document.getElementById('summary-others').innerHTML = others.length === 0
+                ? `<p class="text-xs text-slate-400 text-center py-4">Ekipman işlemi yok.</p>`
+                : [...others].sort((a,b) => new Date(b.date) - new Date(a.date)).map(x => `
+                    <div class="flex justify-between items-center p-2.5 rounded-xl bg-sky-50/70 border border-sky-100 text-xs">
+                        <div>
+                            <span class="font-bold text-gok-600">${escapeHtml(x.type)}</span>
+                            <span class="text-slate-500 block text-[11px]">${getF(x.fieldId)} • ${formatDate(x.date)}</span>
+                        </div>
+                        <span class="font-bold text-slate-700">${Number(x.cost).toLocaleString('tr-TR')} ₺</span>
+                    </div>
+                `).join('');
+        }
+
+        function calcSeed() {
+            const t = (parseFloat(document.getElementById('field-area').value) || 0) * (parseFloat(document.getElementById('field-seed-kg').value) || 0);
+            document.getElementById('calc-seed-total').textContent = `${t.toLocaleString('tr-TR')} kg`;
+            return t;
+        }
+
+        function fieldItems(id) {
+            const pick = (arr, kind, title, desc) => arr.filter(x => x.fieldId === id).map(x => ({ kind, date: x.date, time: x.time || '', cost: Number(x.cost) || 0, title: title(x), desc: desc(x) }));
+            return [
+                ...pick(ferts, 'fert', x => `${x.name} (${x.subtype})`, x => `${x.kgDa} kg/da • Toplam ${x.totalKg} kg • ${x.bags} torba`),
+                ...pick(foliars, 'foliar', x => fItems(x).map(i => i.name).join(' + '), x => fItems(x).map(i => `${i.name} ${i.dose} ${i.doseUnit || ''}/da`).join(', ')),
+                ...pick(others, 'other', x => x.type, x => x.material || ''),
+                ...pick(irrigations, 'irr', x => 'Sulama', x => [x.waterCost ? `Su ${x.hours} saat` : '', x.fertName ? `${x.fertName} • ${x.bags} torba` : ''].filter(Boolean).join(' • ') || 'Gübresiz sulama')
+            ].sort((a, b) => (b.date + b.time).localeCompare(a.date + a.time));
+        }
+
+        function toggleField(id) { openField = openField === id ? null : id; renderFields(); }
+
+        function fieldDetail(id) {
+            const f = fields.find(x => x.id === id), items = fieldItems(id);
+            const tot = k => items.filter(i => i.kind === k).reduce((s, i) => s + i.cost, 0);
+            const total = items.reduce((s, i) => s + i.cost, 0);
+            const n = v => Math.round(v).toLocaleString('tr-TR') + ' ₺';
+            const per = v => daTxt(v, f);
+            const box = (label, v, cls, plain) => `<div class="p-2.5 rounded-xl border ${cls} text-center"><div class="text-[10px] font-semibold text-slate-500">${label}</div><div class="text-xs font-extrabold">${n(v)}</div>${plain ? '' : `<div class="text-[10px] text-slate-500">${per(v)}</div>`}</div>`;
+            return `<div class="col-span-full glass-card p-4 rounded-2xl border border-emerald-300 shadow-sm space-y-3">
+                <div class="flex justify-between items-center">
+                    <h4 class="font-bold text-sm text-tarla-700">${escapeHtml(f.name)} • Yapılan İşlemler ve Masraflar</h4>
+                    <button onclick="toggleField('${id}')" class="text-slate-400 hover:text-slate-600 p-1"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+                    ${box('Gübreleme', tot('fert'), KINDS.fert.cls)}${box('Yaprak Gübresi', tot('foliar'), KINDS.foliar.cls)}${box('Ekipman / Yakıt', tot('other'), KINDS.other.cls)}
+                    ${box('Sulama (Su + Gübre)', tot('irr'), KINDS.irr.cls)}${box('Toplam Masraf', total, 'border-emerald-300 bg-emerald-50 text-emerald-800')}${box('Dönüm Başı Masraf', total / Number(f.area), 'border-slate-200 bg-slate-50 text-slate-700', true)}
+                </div>
+                <div class="space-y-2 max-h-80 overflow-y-auto">${items.length ? items.map(i => `<div class="p-2.5 rounded-xl border ${KINDS[i.kind].cls} text-xs flex justify-between gap-2"><div><div class="font-bold">${KINDS[i.kind].name}: ${escapeHtml(i.title)}</div><div class="text-slate-600">${escapeHtml(i.desc)}</div></div><div class="text-right whitespace-nowrap"><div class="text-slate-500">${formatDate(i.date)} ${i.time}</div><div class="font-bold">${n(i.cost)}</div><div class="text-[10px] text-slate-500">${per(i.cost)}</div></div></div>`).join('') : '<p class="text-xs text-slate-400 text-center py-4">Bu tarla için henüz işlem yok.</p>'}</div>
+            </div>`;
+        }
+
+        function renderFields() {
+            const container = document.getElementById('fields-list');
+            if (fields.length === 0) {
+                container.innerHTML = `<div class="col-span-full glass-card p-6 rounded-2xl border border-emerald-100 text-center text-slate-500 text-xs">Henüz tarla eklemediniz.</div>`;
+                return;
+            }
+            if (openField && !fields.some(f => f.id === openField)) openField = null;
+            const cols = window.matchMedia('(min-width:640px)').matches ? 2 : 1;
+            const openIdx = fields.findIndex(f => f.id === openField);
+            const rowEnd = openIdx < 0 ? -1 : Math.min(fields.length, (Math.floor(openIdx / cols) + 1) * cols) - 1;
+            container.innerHTML = fields.map((f, i) => {
+                const items = fieldItems(f.id), total = items.reduce((s, x) => s + x.cost, 0), isOpen = f.id === openField;
+                const seed = (f.seedTotalKg || f.units) ? `<p class="text-[11px] text-slate-500 mt-0.5">${f.seedTotalKg ? `Tohum: ${f.seedKgDa} kg/da • Toplam ${Number(f.seedTotalKg).toLocaleString('tr-TR')} kg` : ''}${f.seedTotalKg && f.units ? ' • ' : ''}${f.units ? `${f.units} ünite` : ''}</p>` : '';
+                return `
+                <div onclick="toggleField('${f.id}')" class="cursor-pointer glass-card p-4 rounded-2xl border ${isOpen ? 'border-emerald-500 ring-2 ring-emerald-200' : 'border-emerald-200'} shadow-sm flex justify-between items-start">
+                    <div>
+                        <h4 class="font-bold text-sm text-tarla-700">${escapeHtml(f.name)}</h4>
+                        <p class="text-xs text-emerald-600 font-semibold mt-0.5">${escapeHtml(f.crop)} • ${f.area} Dekar</p>
+                        ${seed}
+                        <p class="text-[11px] text-slate-600 mt-1.5">${items.length} işlem • Masraf: <strong class="text-tarla-700">${Math.round(total).toLocaleString('tr-TR')} ₺</strong>${daBadge(total, f)}</p>
+                    </div>
+                    <div class="flex items-center gap-1.5 text-slate-400">
+                        <i class="fa-solid fa-chevron-${isOpen ? 'up' : 'down'} text-xs"></i>
+                        <button onclick="event.stopPropagation(); startEdit('field', '${f.id}')" class="hover:text-sky-600 p-1"><i class="fa-solid fa-pen text-xs"></i></button>
+                        <button onclick="event.stopPropagation(); deleteItem('field', '${f.id}')" class="hover:text-rose-500 p-1"><i class="fa-solid fa-trash-can text-xs"></i></button>
+                    </div>
+                </div>` + (i === rowEnd ? fieldDetail(openField) : '');
+            }).join('');
+        }
+
+        function populateFieldSelects() {
+            const selects = document.querySelectorAll('.field-select');
+            const options = fields.length > 0 
+                ? fields.map(f => `<option value="${f.id}">${escapeHtml(f.name)} (${f.area} da - ${escapeHtml(f.crop)})</option>`).join('')
+                : `<option value="">Önce Tarla Ekleyin</option>`;
+            selects.forEach(s => s.innerHTML = options);
+            ['fert', 'irr', 'foliar', 'other'].forEach(k => renderChecks(k));
+        }
+
+        function renderFerts() {
+            const container = document.getElementById('fert-list');
+            if (ferts.length === 0) {
+                container.innerHTML = `<p class="text-xs text-slate-400 text-center py-6">Kayıt yok.</p>`;
+                return;
+            }
+            container.innerHTML = [...ferts].sort((a,b) => new Date(b.date) - new Date(a.date)).map(x => {
+                const f = fields.find(fl => fl.id === x.fieldId);
+                return `
+                    <div class="p-3.5 rounded-xl border border-amber-200 bg-amber-50/40 text-xs">
+                        <div class="flex justify-between font-bold text-amber-800 mb-1">
+                            <span>${escapeHtml(x.name)} (${escapeHtml(x.subtype)})</span>
+                            <div class="flex items-center gap-2">
+                                <span class="font-normal text-slate-500">${formatDate(x.date)}</span>
+                                <button onclick="startEdit('fert', '${x.id}')" class="text-slate-400 hover:text-sky-600"><i class="fa-solid fa-pen"></i></button>
+                                <button onclick="deleteItem('fert', '${x.id}')" class="text-slate-400 hover:text-rose-500"><i class="fa-solid fa-trash-can"></i></button>
+                            </div>
+                        </div>
+                        <p class="text-slate-600">Tarla: <strong>${f ? escapeHtml(f.name) : '-'}</strong> | ${x.kgDa} kg/da (Toplam ${x.totalKg} kg / <strong>${x.bags} torba</strong>) | Maliyet: <strong class="text-amber-700">${Number(x.cost).toLocaleString('tr-TR')} ₺</strong>${daBadge(x.cost, f)}</p>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        const fItems = x => x.items || [{ kind: 'ext', name: x.name, dose: x.dose, doseUnit: x.unit, packUnit: x.unit, packSize: x.packSize, packPrice: x.packPrice, totalAmount: x.totalAmount, packs: x.packs, cost: x.cost }];
+        function renderFoliars() {
+            const container = document.getElementById('foliar-list');
+            if (foliars.length === 0) {
+                container.innerHTML = `<p class="text-xs text-slate-400 text-center py-6">Kayıt yok.</p>`;
+                return;
+            }
+            container.innerHTML = [...foliars].sort((a,b) => new Date(b.date) - new Date(a.date)).map(x => {
+                const f = fields.find(fl => fl.id === x.fieldId), its = fItems(x);
+                return `
+                    <div class="p-3.5 rounded-xl border border-lime-200 bg-lime-50/40 text-xs">
+                        <div class="flex justify-between font-bold text-lime-800 mb-1">
+                            <span>${escapeHtml(its.map(i => i.name).join(' + '))}</span>
+                            <div class="flex items-center gap-2">
+                                <span class="font-normal text-slate-500">${formatDate(x.date)}</span>
+                                <button onclick="startEdit('foliar', '${x.id}')" class="text-slate-400 hover:text-sky-600"><i class="fa-solid fa-pen"></i></button>
+                                <button onclick="deleteItem('foliar', '${x.id}')" class="text-slate-400 hover:text-rose-500"><i class="fa-solid fa-trash-can"></i></button>
+                            </div>
+                        </div>
+                        <p class="text-slate-600">Tarla: <strong>${f ? escapeHtml(f.name) : '-'}</strong> | Maliyet: <strong class="text-lime-700">${Number(x.cost).toLocaleString('tr-TR')} ₺</strong>${daBadge(x.cost, f)}</p>
+                        ${its.map(i => `<p class="text-[11px] text-slate-600 mt-0.5"><span class="font-semibold">${i.kind === 'mix' ? 'Karışım' : 'Besleyici'}</span> • ${escapeHtml(i.name)}: ${i.dose} ${i.doseUnit || ''}/da • Toplam ${i.totalAmount} ${i.packUnit || ''} • ${i.packs} adet • ${Number(i.cost).toLocaleString('tr-TR')} ₺${daBadge(i.cost, f)}</p>`).join('')}
+                        ${x.notes ? `<p class="text-[11px] text-slate-500 mt-1 italic">${escapeHtml(x.notes)}</p>` : ''}
+                    </div>`;
+            }).join('');
+        }
+
+        function renderOthers() {
+            const container = document.getElementById('other-list');
+            const filterVal = document.getElementById('other-filter') ? document.getElementById('other-filter').value : 'ALL';
+            const filtered = filterVal === 'ALL' ? others : others.filter(x => x.type === filterVal);
+
+            if (filtered.length === 0) {
+                container.innerHTML = `<p class="text-xs text-slate-400 text-center py-6">Kayıt yok.</p>`;
+                return;
+            }
+            container.innerHTML = [...filtered].sort((a,b) => new Date(b.date) - new Date(a.date)).map(x => {
+                const f = fields.find(fl => fl.id === x.fieldId);
+                return `
+                    <div class="p-3.5 rounded-xl border border-sky-200 bg-sky-50/40 text-xs">
+                        <div class="flex justify-between font-bold text-gok-600 mb-1">
+                            <span>${escapeHtml(x.type)}</span>
+                            <div class="flex items-center gap-2">
+                                <span class="font-normal text-slate-500">${formatDate(x.date)}</span>
+                                <button onclick="startEdit('other', '${x.id}')" class="text-slate-400 hover:text-sky-600"><i class="fa-solid fa-pen"></i></button>
+                                <button onclick="deleteItem('other', '${x.id}')" class="text-slate-400 hover:text-rose-500"><i class="fa-solid fa-trash-can"></i></button>
+                            </div>
+                        </div>
+                        <p class="text-slate-600">Tarla: <strong>${f ? escapeHtml(f.name) : '-'}</strong> | ${escapeHtml(x.material || '-')} | Maliyet: <strong class="text-slate-800">${Number(x.cost).toLocaleString('tr-TR')} ₺</strong>${daBadge(x.cost, f)}</p>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        document.getElementById('field-form').addEventListener('submit', e => {
+            e.preventDefault();
+            put(fields, {
+                id: eid('field', 'f_'),
+                name: document.getElementById('field-name').value.trim(),
+                area: parseFloat(document.getElementById('field-area').value),
+                crop: document.getElementById('field-crop').value.trim(),
+                seedKgDa: parseFloat(document.getElementById('field-seed-kg').value) || 0,
+                seedTotalKg: calcSeed(),
+                units: parseFloat(document.getElementById('field-units').value) || 0
+            });
+            saveAll();
+            e.target.reset();
+            calcSeed();
+            showToast('Tarla kaydedildi!');
+        });
+
+        document.getElementById('fert-form').addEventListener('submit', e => {
+            e.preventDefault();
+            if (fields.length === 0) return showToast('Önce bir tarla ekleyin!', 'error');
+            const ids = selIds('fert');
+            if (ids.length === 0) return showToast('En az bir tarla seçin!', 'error');
+            const fertNameVal = document.getElementById('fert-name').value.trim();
+            const bagPriceVal = parseFloat(document.getElementById('fert-bag-price').value);
+            const kgDaVal = parseFloat(document.getElementById('fert-kg-da').value);
+            ids.forEach((fid, i) => {
+                const area = Number(fields.find(f => f.id === fid).area);
+                const totalKg = area * kgDaVal, bags = totalKg / 50;
+                put(ferts, {
+                    id: eid('fert', 'g_', i),
+                    date: document.getElementById('fert-date').value,
+                    subtype: document.getElementById('fert-subtype').value.trim(),
+                    fieldId: fid,
+                    name: fertNameVal,
+                    kgDa: kgDaVal,
+                    bagPrice: bagPriceVal,
+                    totalKg: totalKg,
+                    bags: bags.toFixed(1),
+                    cost: Math.round(bags * bagPriceVal),
+                    notes: document.getElementById('fert-notes').value.trim()
+                });
+            });
+            saveAll();
+            saveStickyFertPrefs();
+
+            // Sadece diğer alanları sıfırla, gübre cinsi ve torba fiyatı sabit kalsın
+            document.getElementById('fert-kg-da').value = '';
+            document.getElementById('fert-notes').value = '';
+            document.getElementById('fert-date').valueAsDate = new Date();
+            calcFertCost();
+            showToast('Gübreleme kaydedildi! (Gübre cinsi ve fiyatı korundu)');
+        });
+
+        document.getElementById('foliar-form').addEventListener('submit', e => {
+            e.preventDefault();
+            if (fields.length === 0) return showToast('Önce bir tarla ekleyin!', 'error');
+            const ids = selIds('foliar');
+            if (ids.length === 0) return showToast('En az bir tarla seçin!', 'error');
+            const probe = readProds(1);
+            if (probe.length === 0 || probe.some(p => !p.name || p.dose <= 0 || p.packSize <= 0)) return showToast('Her ürün için ad, dozaj ve ambalaj boyutu girin!', 'error');
+            ids.forEach((fid, i) => {
+                const items = readProds(Number(fields.find(f => f.id === fid).area));
+                put(foliars, {
+                    id: eid('foliar', 'y_', i),
+                    date: document.getElementById('foliar-date').value,
+                    fieldId: fid,
+                    name: items.map(p => p.name).join(' + '),
+                    items,
+                    packs: items.reduce((s, p) => s + p.packs, 0).toFixed(1),
+                    cost: items.reduce((s, p) => s + p.cost, 0),
+                    notes: document.getElementById('foliar-notes').value.trim()
+                });
+            });
+            saveAll();
+            e.target.reset();
+            clearProds();
+            document.getElementById('foliar-date').valueAsDate = new Date();
+            calcFoliarCost();
+            showToast('Yaprak gübresi kaydedildi!');
+        });
+
+        document.getElementById('other-form').addEventListener('submit', e => {
+            e.preventDefault();
+            if (fields.length === 0) return showToast('Önce bir tarla ekleyin!', 'error');
+            const ids = selIds('other');
+            if (ids.length === 0) return showToast('En az bir tarla seçin!', 'error');
+            const total = parseFloat(document.getElementById('other-cost').value) || 0, totalArea = selArea('other');
+            ids.forEach((fid, i) => {
+                put(others, {
+                    id: eid('other', 'o_', i),
+                    date: document.getElementById('other-date').value,
+                    type: document.getElementById('other-type').value,
+                    fieldId: fid,
+                    material: document.getElementById('other-material').value.trim(),
+                    cost: Math.round(total * Number(fields.find(f => f.id === fid).area) / totalArea)
+                });
+            });
+            saveAll();
+            saveStickyFuelPrefs();
+            document.getElementById('other-material').value = '';
+            document.getElementById('other-date').valueAsDate = new Date();
+            calcFuelCost();
+            showToast('Ekipman işlemi kaydedildi! (Yakıt ayarları korundu)');
+        });
+
+        const selIds = k => fields.filter(f => sel[k].has(f.id)).map(f => f.id);
+        const selArea = k => fields.filter(f => sel[k].has(f.id)).reduce((s, f) => s + Number(f.area), 0);
+
+        function renderChecks(k) {
+            sel[k] = new Set([...sel[k]].filter(id => fields.some(f => f.id === id)));
+            document.getElementById(`${k}-field-checks`).innerHTML = fields.length
+                ? fields.map(f => `<label class="flex items-center gap-2 text-xs text-slate-700 cursor-pointer"><input type="checkbox" class="accent-emerald-600" ${sel[k].has(f.id) ? 'checked' : ''} onchange="pickField('${k}', '${f.id}', this.checked)"><span>${escapeHtml(f.name)} <span class="text-slate-400">(${f.area} da - ${escapeHtml(f.crop)})</span></span></label>`).join('')
+                : '<p class="text-xs text-slate-400">Önce tarla ekleyin.</p>';
+            document.getElementById(`${k}-select-all`).textContent = fields.length && sel[k].size === fields.length ? 'Seçimi Temizle' : 'Tümünü Seç';
+        }
+        function pickField(k, id, on) { if (on) sel[k].add(id); else sel[k].delete(id); afterPick(k); }
+        function pickAll(k) { sel[k] = sel[k].size === fields.length ? new Set() : new Set(fields.map(f => f.id)); afterPick(k); }
+        function afterPick(k) { renderChecks(k); ({ fert: calcFertCost, irr: calcIrrCost, foliar: calcFoliarCost, other: calcFuelCost })[k](); }
+
+        function irrHours() {
+            const g = id => document.getElementById(id).value;
+            const h = (new Date(`${g('irr-end-date')}T${g('irr-end-time')}`) - new Date(`${g('irr-date')}T${g('irr-time')}`)) / 36e5;
+            return h > 0 ? h : 0;
+        }
+        function calcIrrCost() {
+            const on = document.getElementById('irr-has-fert').checked;
+            const fert = on ? Math.round((parseFloat(document.getElementById('irr-bags').value) || 0) * (parseFloat(document.getElementById('irr-bag-price').value) || 0)) : 0;
+            const hours = irrHours(), water = Math.round(hours * (parseFloat(document.getElementById('irr-hour-price').value) || 0));
+            const t = (id, v) => { document.getElementById(id).textContent = v; };
+            t('calc-irr-cost', `${fert.toLocaleString('tr-TR')} ₺`);
+            t('calc-irr-hours', `${+hours.toFixed(2)} saat`);
+            t('calc-irr-water', `${water.toLocaleString('tr-TR')} ₺`);
+            t('calc-irr-total', `${(fert + water).toLocaleString('tr-TR')} ₺`);
+            const n = selIds('irr').length;
+            document.getElementById('calc-irr-all-row').classList.toggle('hidden', n < 2);
+            t('calc-irr-all-label', `${n} tarla toplamı:`);
+            t('calc-irr-all', `${((fert + water) * n).toLocaleString('tr-TR')} ₺`);
+            const ar = selArea('irr');
+            t('calc-irr-da', ar > 0 ? `${(((fert + water) * n) / ar).toLocaleString('tr-TR', { maximumFractionDigits: 2 })} ₺/da` : '-');
+            return fert + water;
+        }
+        function toggleIrrFert() {
+            document.getElementById('irr-fert-box').classList.toggle('hidden', !document.getElementById('irr-has-fert').checked);
+            calcIrrCost();
+        }
+
+        function renderIrrigations() {
+            const c = document.getElementById('irr-list');
+            if (irrigations.length === 0) { c.innerHTML = `<p class="text-xs text-slate-400 text-center py-6">Kayıt yok.</p>`; return; }
+            c.innerHTML = [...irrigations].sort((a, b) => (b.date + (b.time || '')).localeCompare(a.date + (a.time || ''))).map(x => {
+                const f = fields.find(fl => fl.id === x.fieldId);
+                return `
+                    <div class="p-3.5 rounded-xl border border-cyan-200 bg-cyan-50/40 text-xs">
+                        <div class="flex justify-between font-bold text-cyan-800 mb-1">
+                            <span>${f ? escapeHtml(f.name) : '-'}</span>
+                            <div class="flex items-center gap-2">
+                                <span class="font-normal text-slate-500">${irrRange(x)}</span>
+                                <button onclick="startEdit('irr', '${x.id}')" class="text-slate-400 hover:text-sky-600"><i class="fa-solid fa-pen"></i></button>
+                                <button onclick="deleteItem('irr', '${x.id}')" class="text-slate-400 hover:text-rose-500"><i class="fa-solid fa-trash-can"></i></button>
+                            </div>
+                        </div>
+                        <p class="text-slate-600">${x.waterCost ? `Su: ${x.hours} saat × ${Number(x.hourPrice).toLocaleString('tr-TR')} ₺/saat = <strong>${Number(x.waterCost).toLocaleString('tr-TR')} ₺</strong> | ` : ''}${x.fertName ? `Gübre: <strong>${escapeHtml(x.fertName)}</strong> ${x.bags} torba × ${Number(x.bagPrice).toLocaleString('tr-TR')} ₺ | ` : ''}${x.waterCost || x.fertName ? '' : 'Gübresiz sulama | '}Toplam: <strong class="text-cyan-700">${Number(x.cost).toLocaleString('tr-TR')} ₺</strong>${daBadge(x.cost, f)}</p>
+                        ${x.notes ? `<p class="text-[11px] text-slate-500 mt-1 italic">${escapeHtml(x.notes)}</p>` : ''}
+                    </div>`;
+            }).join('');
+        }
+
+        document.getElementById('irr-form').addEventListener('submit', e => {
+            e.preventDefault();
+            const ids = selIds('irr');
+            if (new Date(`${document.getElementById('irr-end-date').value}T${document.getElementById('irr-end-time').value}`) < new Date(`${document.getElementById('irr-date').value}T${document.getElementById('irr-time').value}`)) return showToast('Bitiş, başlangıçtan önce olamaz!', 'error');
+            if (ids.length === 0) return showToast('En az bir tarla seçin!', 'error');
+            const on = document.getElementById('irr-has-fert').checked;
+            const name = document.getElementById('irr-fert-name').value.trim();
+            if (on && !name) return showToast('Gübre adını girin!', 'error');
+            const bags = on ? parseFloat(document.getElementById('irr-bags').value) || 0 : 0;
+            const price = on ? parseFloat(document.getElementById('irr-bag-price').value) || 0 : 0;
+            const hours = irrHours(), hp = parseFloat(document.getElementById('irr-hour-price').value) || 0;
+            localStorage.setItem('tarla_v4_irr_hp', hp || '');
+            ids.forEach((fid, i) => {
+                const share = 1; // her tarlaya girilen değerler aynen uygulanır
+                put(irrigations, {
+                    id: eid('irr', 'i_', i),
+                    date: document.getElementById('irr-date').value,
+                    time: document.getElementById('irr-time').value,
+                    endDate: document.getElementById('irr-end-date').value,
+                    endTime: document.getElementById('irr-end-time').value,
+                    fieldId: fid,
+                    fertName: on ? name : '',
+                    bags: +(bags * share).toFixed(2),
+                    bagPrice: price,
+                    hours: +hours.toFixed(2),
+                    hourPrice: +(hp * share).toFixed(2),
+                    waterCost: Math.round(hours * hp * share),
+                    cost: Math.round(bags * price * share) + Math.round(hours * hp * share),
+                    notes: document.getElementById('irr-notes').value.trim()
+                });
+            });
+            saveAll();
+            document.getElementById('irr-notes').value = '';
+            showToast(`Sulama ${ids.length} tarla için kaydedildi!`);
+        });
+
+        function put(arr, rec) {
+            const i = arr.findIndex(x => x.id === rec.id);
+            if (i >= 0) arr[i] = rec; else arr.push(rec);
+            if (editing.type && editing.id === rec.id) { const t = editing.type; editing = { type: null, id: null }; setEditUI(t, false); }
+        }
+        const eid = (t, pre, i = 0) => (editing.type === t && i === 0) ? editing.id : pre + Date.now() + '_' + i;
+
+        function setIrrNow() {
+            const n = new Date(), pad = v => String(v).padStart(2, '0');
+            const d = `${n.getFullYear()}-${pad(n.getMonth() + 1)}-${pad(n.getDate())}`, t = `${pad(n.getHours())}:${pad(n.getMinutes())}`;
+            ['irr-date', 'irr-end-date'].forEach(id => document.getElementById(id).value = d);
+            ['irr-time', 'irr-end-time'].forEach(id => document.getElementById(id).value = t);
+            document.getElementById('irr-hour-price').value = localStorage.getItem('tarla_v4_irr_hp') || '';
+        }
+        function irrRange(x) {
+            let t = `${formatDate(x.date)} ${x.time || ''}`;
+            if (x.endDate) {
+                t += ` – ${formatDate(x.endDate)} ${x.endTime || ''}`;
+                const h = (new Date(`${x.endDate}T${x.endTime}`) - new Date(`${x.date}T${x.time}`)) / 36e5;
+                if (h >= 0) t += ` (${+h.toFixed(1)} saat)`;
+            }
+            return t;
+        }
+
+        function addProd(kind, d = {}) {
+            const row = document.createElement('div');
+            const inp = 'min-w-0 flex-1 px-2.5 py-2 rounded-xl border border-slate-200 text-xs bg-white outline-none', selc = 'px-1.5 py-2 rounded-xl border border-slate-200 text-xs bg-white outline-none';
+            const lb = 'block text-[11px] font-semibold text-slate-600 mb-1', opts = a => a.map(o => `<option value="${o}">${o}</option>`).join('');
+            row.className = 'prod-row p-2.5 rounded-xl border border-slate-200 bg-white space-y-2';
+            row.dataset.kind = kind;
+            row.innerHTML = `
+                <div class="flex gap-2 items-center">
+                    <input type="text" class="p-name ${inp}" placeholder="Ürün adı (Örn: Çinko, Aminoasit)" oninput="calcFoliarCost()">
+                    <button type="button" onclick="this.closest('.prod-row').remove(); calcFoliarCost()" class="text-slate-400 hover:text-rose-500 p-1"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+                <div class="grid grid-cols-2 gap-2">
+                    <div><label class="${lb}">Dönüme Dozaj</label><div class="flex gap-1"><input type="number" min="0" step="0.01" class="p-dose ${inp}" placeholder="Örn: 250" oninput="calcFoliarCost()"><select class="p-dunit ${selc}" onchange="calcFoliarCost()">${opts(['cc', 'ml', 'L', 'Kg'])}</select></div></div>
+                    <div><label class="${lb}">Ambalaj Boyutu</label><div class="flex gap-1"><input type="number" min="0.1" step="0.1" class="p-size ${inp}" placeholder="Örn: 5" oninput="calcFoliarCost()"><select class="p-punit ${selc}" onchange="calcFoliarCost()">${opts(['L', 'Kg'])}</select></div></div>
+                </div>
+                <div><label class="${lb}">1 Ambalaj Fiyatı (₺)</label><input type="number" min="0" step="1" class="p-price w-full ${inp}" placeholder="Örn: 1200" oninput="calcFoliarCost()"></div>`;
+            document.getElementById(`prod-${kind}`).appendChild(row);
+            const set = (c, v) => { row.querySelector(c).value = v == null ? '' : v; };
+            set('.p-name', d.name); set('.p-dose', d.dose); set('.p-dunit', d.doseUnit || 'cc'); set('.p-size', d.packSize); set('.p-punit', d.packUnit || 'L'); set('.p-price', d.packPrice);
+            calcFoliarCost();
+        }
+        function clearProds() { document.querySelectorAll('#foliar-form .prod-row').forEach(r => r.remove()); }
+
+        function setEditUI(type, on) {
+            const b = document.getElementById(FORMS[type]).querySelector('button[type=submit]');
+            if (!b.dataset.t) b.dataset.t = b.textContent;
+            b.textContent = on ? 'Değişiklikleri Kaydet' : b.dataset.t;
+            document.getElementById('edit-bar-' + type).classList.toggle('hidden', !on);
+        }
+        function startEdit(type, id) {
+            const x = ({ field: fields, fert: ferts, foliar: foliars, other: others, irr: irrigations })[type].find(r => r.id === id);
+            if (!x) return;
+            if (editing.type) setEditUI(editing.type, false);
+            editing = { type, id };
+            const v = (el, val) => { document.getElementById(el).value = val == null ? '' : val; };
+            if (sel[type]) { sel[type] = new Set([x.fieldId]); renderChecks(type); }
+            if (type === 'field') { v('field-name', x.name); v('field-area', x.area); v('field-crop', x.crop); v('field-seed-kg', x.seedKgDa || ''); v('field-units', x.units || ''); calcSeed(); }
+            if (type === 'fert') { v('fert-date', x.date); v('fert-subtype', x.subtype); v('fert-name', x.name); v('fert-kg-da', x.kgDa); v('fert-bag-price', x.bagPrice); v('fert-notes', x.notes); calcFertCost(); }
+            if (type === 'foliar') { v('foliar-date', x.date); v('foliar-notes', x.notes); clearProds(); fItems(x).forEach(it => addProd(it.kind, it)); }
+            if (type === 'other') { v('other-date', x.date); v('other-type', x.type); v('other-material', x.material); v('other-cost', x.cost); calcOtherDa(); }
+            if (type === 'irr') {
+                v('irr-date', x.date); v('irr-time', x.time); v('irr-end-date', x.endDate || x.date); v('irr-end-time', x.endTime || x.time); v('irr-notes', x.notes); v('irr-hour-price', x.hourPrice);
+                document.getElementById('irr-has-fert').checked = !!x.fertName;
+                v('irr-fert-name', x.fertName); v('irr-bags', x.fertName ? x.bags : ''); v('irr-bag-price', x.fertName ? x.bagPrice : '');
+                toggleIrrFert();
+            }
+            setEditUI(type, true);
+            switchTab({ field: 'fields', fert: 'fertilizer', foliar: 'foliar', other: 'other', irr: 'irrigation' }[type]);
+            document.getElementById(FORMS[type]).scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+        function cancelEdit() {
+            const t = editing.type;
+            if (!t) return;
+            editing = { type: null, id: null };
+            setEditUI(t, false);
+            document.getElementById(FORMS[t]).reset();
+            if (sel[t]) sel[t] = new Set();
+            if (t === 'foliar') clearProds();
+            if (t === 'field') calcSeed();
+            if (t === 'irr') { setIrrNow(); toggleIrrFert(); }
+            const d = new Date();
+            ['fert-date', 'foliar-date', 'other-date'].forEach(id => { document.getElementById(id).valueAsDate = d; });
+            loadStickyFertPrefs();
+            loadStickyFuelPrefs();
+            updateAllViews();
+        }
+
+        // ===== BULUT EŞİTLEME (Google hesabı) =====
+        // Kendi Firebase projenizin bilgilerini yazın: Firebase Console > Proje ayarları > Web uygulaması.
+        const FIREBASE_CONFIG = { 
+  apiKey: 'AIzaSyDzv8D6J4EswZOxw4pL-LfuygjrYRwl_lo', 
+  authDomain: 'akilli-tarla-asistani.firebaseapp.com', 
+  projectId: 'akilli-tarla-asistani', 
+  appId: '1:276266768522:web:b342c4c651513def9eb573' 
+};
+        const CLOUD_COLS = { fields: () => fields, ferts: () => ferts, foliars: () => foliars, others: () => others, irrigations: () => irrigations };
+        const cloud = { user: null, db: null, auth: null, unsub: null, synced: {}, first: true, last: null };
+        let syncMute = false, syncTimer = null;
+        const cHash = str => { let h = 5381; for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) | 0; return h; };
+        const syncKey = () => 'tarla_v4_synced_' + cloud.user.uid;
+        const recCol = () => cloud.db.collection('users').doc(cloud.user.uid).collection('records');
+
+        function scheduleSync() { if (syncMute || !cloud.user) return; clearTimeout(syncTimer); syncTimer = setTimeout(syncPush, 600); }
+
+        async function syncPush() {
+            if (!cloud.user || !cloud.db) return;
+            const now = {}, ops = [];
+            Object.entries(CLOUD_COLS).forEach(([t, get]) => get().forEach(r => {
+                const d = JSON.stringify(r), k = `${t}__${r.id}`, h = cHash(d);
+                now[k] = h;
+                if (cloud.synced[k] !== h) ops.push({ k, t, d, h });
+            }));
+            Object.keys(cloud.synced).forEach(k => { if (!(k in now)) ops.push({ k, del: true }); });
+            if (!ops.length) return;
+            try {
+                for (let i = 0; i < ops.length; i += 400) {
+                    const chunk = ops.slice(i, i + 400), b = cloud.db.batch();
+                    chunk.forEach(o => o.del ? b.delete(recCol().doc(o.k)) : b.set(recCol().doc(o.k), { t: o.t, d: o.d }));
+                    await b.commit();
+                    chunk.forEach(o => { if (o.del) delete cloud.synced[o.k]; else cloud.synced[o.k] = o.h; });
+                    localStorage.setItem(syncKey(), JSON.stringify(cloud.synced));
+                }
+                cloud.last = new Date(); setSyncUI('in');
+            } catch (err) { setSyncUI('err', err.code || err.message); }
+        }
+
+        function removeLocal(k) {
+            const i0 = k.indexOf('__'), arr = CLOUD_COLS[k.slice(0, i0)] && CLOUD_COLS[k.slice(0, i0)]();
+            if (!arr) return false;
+            const i = arr.findIndex(x => x.id === k.slice(i0 + 2));
+            if (i < 0) return false;
+            arr.splice(i, 1);
+            return true;
+        }
+        function applyRemote(snap) {
+            if (!cloud.user) return;
+            let dirty = false;
+            if (cloud.first) {
+                cloud.first = false;
+                const ids = new Set(snap.docs.map(d => d.id));
+                Object.keys(cloud.synced).forEach(k => { if (!ids.has(k)) { dirty = removeLocal(k) || dirty; delete cloud.synced[k]; } });
+            }
+            snap.docChanges().forEach(c => {
+                const k = c.doc.id;
+                if (c.doc.metadata.hasPendingWrites) return;
+                if (c.type === 'removed') { dirty = removeLocal(k) || dirty; delete cloud.synced[k]; return; }
+                const x = c.doc.data(), arr = CLOUD_COLS[x.t] && CLOUD_COLS[x.t]();
+                if (!arr) return;
+                const rec = JSON.parse(x.d), i = arr.findIndex(r => r.id === rec.id);
+                if (i < 0) { arr.push(rec); dirty = true; }
+                else if (JSON.stringify(arr[i]) !== x.d) { arr[i] = rec; dirty = true; }
+                cloud.synced[k] = cHash(x.d);
+            });
+            localStorage.setItem(syncKey(), JSON.stringify(cloud.synced));
+            if (dirty) { syncMute = true; saveAll(); syncMute = false; }
+        }
+        function startListen() {
+            cloud.first = true;
+            cloud.unsub = recCol().onSnapshot(snap => {
+                applyRemote(snap);
+                syncPush();
+                cloud.last = new Date(); setSyncUI('in');
+            }, err => setSyncUI('err', err.code || err.message));
+        }
+
+        function initCloud() {
+            if (!FIREBASE_CONFIG.apiKey) return setSyncUI('nocfg');
+            if (typeof firebase === 'undefined') return setSyncUI('nosdk');
+            firebase.initializeApp(FIREBASE_CONFIG);
+            cloud.auth = firebase.auth(); cloud.db = firebase.firestore();
+            setSyncUI('out');
+            cloud.auth.onAuthStateChanged(u => {
+                if (cloud.unsub) { cloud.unsub(); cloud.unsub = null; }
+                cloud.user = u;
+                if (!u) return setSyncUI('out');
+                const last = localStorage.getItem('tarla_v4_last_uid');
+                if (last && last !== u.uid) { fields = []; ferts = []; foliars = []; others = []; irrigations = []; syncMute = true; saveAll(); syncMute = false; }
+                localStorage.setItem('tarla_v4_last_uid', u.uid);
+                cloud.synced = JSON.parse(localStorage.getItem(syncKey()) || '{}');
+                setSyncUI('in');
+                startListen();
+            });
+        }
+        function cloudLogin() {
+            if (!cloud.auth) return;
+            const pr = new firebase.auth.GoogleAuthProvider();
+            pr.setCustomParameters({ prompt: 'select_account' });
+            const mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+            (mobile ? cloud.auth.signInWithRedirect(pr) : cloud.auth.signInWithPopup(pr)).catch(err => setSyncUI('err', err.code || err.message));
+        }
+        function cloudLogout() { if (cloud.auth) cloud.auth.signOut(); }
+
+        function setSyncUI(state, msg) {
+            const chip = document.getElementById('sync-chip'), card = document.getElementById('sync-card');
+            if (!chip || !card) return;
+            const u = cloud.user;
+            chip.innerHTML = state === 'in' ? `<i class="fa-solid fa-cloud-arrow-up"></i><span>${escapeHtml((u.displayName || u.email || '').split(' ')[0])}</span>`
+                : state === 'err' ? `<i class="fa-solid fa-triangle-exclamation"></i><span>Senkron hatası</span>` : `<i class="fa-brands fa-google"></i><span>Giriş Yap</span>`;
+            const btn = 'inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold shadow-sm transition-all';
+            const hints = { 'permission-denied': 'Firestore güvenlik kuralları bu hesaba izin vermiyor.', 'auth/unauthorized-domain': 'Bu web adresini Firebase > Authentication > Settings > Authorized domains listesine ekleyin.', 'auth/operation-not-supported-in-this-environment': 'Giriş için uygulamanın http/https adresinden açılması gerekir.' };
+            const login = `<button onclick="cloudLogin()" class="${btn} bg-white border border-slate-300 text-slate-700 hover:bg-slate-50"><i class="fa-brands fa-google text-rose-500"></i>Google ile Giriş Yap</button>`;
+            let body = '';
+            if (state === 'nocfg') body = `<p class="text-xs text-slate-600 mb-2">Bulut eşitleme henüz kurulu değil. Kurulum (bir kez):</p>
+                <ol class="list-decimal ml-4 text-xs text-slate-600 space-y-1 mb-3">
+                    <li><b>console.firebase.google.com</b> adresinde ücretsiz bir proje oluşturun.</li>
+                    <li>Authentication &gt; Sign-in method bölümünden <b>Google</b>’ı etkinleştirin.</li>
+                    <li>Firestore Database oluşturun; Rules sekmesine aşağıdaki kuralları yapıştırıp yayınlayın.</li>
+                    <li>Proje ayarları &gt; Web uygulaması ekleyin; apiKey, authDomain, projectId, appId değerlerini dosyadaki <b>FIREBASE_CONFIG</b> alanına yazın.</li>
+                    <li>Uygulamayı bir web adresinden açın (Firebase Hosting, Netlify veya GitHub Pages) ve bu adresi Authentication &gt; Settings &gt; Authorized domains listesine ekleyin.</li>
+                    <li>Her cihazda aynı adresi açıp Google ile giriş yapın.</li>
+                </ol>
+                <pre class="text-[11px] bg-slate-900 text-emerald-200 p-3 rounded-xl overflow-x-auto select-all">rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid}/{document=**} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+  }
+}</pre>`;
+            else if (state === 'nosdk') body = `<p class="text-xs text-slate-600">Firebase yüklenemedi. İnternet bağlantınızı kontrol edin; uygulama bu cihazda yerel çalışmaya devam ediyor.</p>`;
+            else if (state === 'in') body = `<div class="flex items-center gap-3">
+                    ${u.photoURL ? `<img src="${escapeHtml(u.photoURL)}" referrerpolicy="no-referrer" class="w-11 h-11 rounded-full border border-slate-200">` : ''}
+                    <div class="min-w-0"><p class="text-sm font-bold text-slate-800 truncate">${escapeHtml(u.displayName || '')}</p><p class="text-xs text-slate-500 truncate">${escapeHtml(u.email || '')}</p></div>
+                </div>
+                <p class="text-xs text-emerald-700 font-semibold mt-3"><i class="fa-solid fa-cloud-arrow-up mr-1"></i>Eşitleme açık • Son eşitleme: ${cloud.last ? cloud.last.toTimeString().slice(0, 5) : '-'}</p>
+                <p class="text-[11px] text-slate-500 mt-1">Aynı Google hesabıyla giriş yaptığınız her cihazda kayıtlarınız aynı görünür.</p>
+                <button onclick="cloudLogout()" class="${btn} mt-3 bg-slate-100 text-slate-700 hover:bg-slate-200"><i class="fa-solid fa-right-from-bracket"></i>Çıkış Yap</button>`;
+            else if (state === 'err') body = `<p class="text-xs text-rose-600 font-semibold mb-1">Hata: ${escapeHtml(msg || '')}</p><p class="text-xs text-slate-600 mb-3">${escapeHtml(hints[msg] || 'Bağlantıyı ve Firebase ayarlarını kontrol edin.')}</p>${u ? `<button onclick="cloudLogout()" class="${btn} bg-slate-100 text-slate-700 hover:bg-slate-200">Çıkış Yap</button>` : login}`;
+            else body = `<p class="text-xs text-slate-600 mb-3">${location.protocol === 'file:' ? 'Google girişi için uygulamanın bir web adresinden (https) açılması gerekir; dosyayı doğrudan açarsanız giriş çalışmaz.' : 'Giriş yapınca telefon, traktör ve bilgisayardaki tüm kayıtlarınız otomatik eşitlenir.'}</p>${login}`;
+            card.innerHTML = `<h3 class="text-base font-bold text-slate-800 mb-3"><i class="fa-brands fa-google text-sky-600 mr-2"></i>Hesap ve Bulut Eşitleme</h3>${body}`;
+        }
+
+        const daTxt = (cost, f) => f && Number(f.area) > 0 ? `${(Number(cost) / Number(f.area)).toLocaleString('tr-TR', { maximumFractionDigits: 2 })} ₺/da` : '';
+        const daBadge = (cost, f) => daTxt(cost, f) ? ` <span class="font-semibold text-emerald-700">(${daTxt(cost, f)})</span>` : '';
+        function calcOtherDa() {
+            const a = selArea('other'), c = parseFloat(document.getElementById('other-cost').value) || 0;
+            document.getElementById('other-da').textContent = a > 0 ? `Dönüm başı: ${(c / a).toLocaleString('tr-TR', { maximumFractionDigits: 2 })} ₺/da` : '';
+        }
+
+        function deleteItem(type, id) {
+            if (type === 'field') fields = fields.filter(x => x.id !== id);
+            if (type === 'fert') ferts = ferts.filter(x => x.id !== id);
+            if (type === 'foliar') foliars = foliars.filter(x => x.id !== id);
+            if (type === 'other') others = others.filter(x => x.id !== id);
+            if (type === 'irr') irrigations = irrigations.filter(x => x.id !== id);
+            saveAll();
+            showToast('Kayıt silindi.', 'info');
+        }
+
+        // Açık API (Pollinations AI)
+        async function callOpenAI(promptText) {
+            const response = await fetch("https://text.pollinations.ai/", {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    messages: [
+                        { role: 'system', content: "Sen Türkiye'deki çiftçilere yardımcı olan uzman bir Ziraat Mühendisisin. Yanıtların Türkçe, kısa, pratik ve net olsun." },
+                        { role: 'user', content: promptText }
+                    ],
+                    model: 'openai',
+                    seed: Math.floor(Math.random() * 10000)
+                })
+            });
+            if (!response.ok) throw new Error('API hatası');
+            return await response.text();
+        }
+
+        function appendMessage(sender, text, isLoading = false) {
+            const container = document.getElementById('chat-messages');
+            const msgDiv = document.createElement('div');
+            const id = 'msg_' + Date.now();
+            msgDiv.id = id;
+            if (sender === 'user') {
+                msgDiv.className = 'flex items-start gap-2.5 justify-end';
+                msgDiv.innerHTML = `<div class="bg-tarla-600 text-white p-3 rounded-2xl rounded-tr-none text-xs max-w-[85%] shadow-sm">${escapeHtml(text)}</div>`;
+            } else {
+                msgDiv.className = 'flex items-start gap-2.5';
+                const contentHtml = isLoading ? `<span><i class="fa-solid fa-spinner fa-spin mr-1"></i> Yanıt hazırlanıyor...</span>` : `<div class="markdown-body">${formatSimpleMarkdown(text)}</div>`;
+                msgDiv.innerHTML = `<div class="bg-tarla-600 text-white p-2.5 rounded-xl text-xs shadow-sm"><i class="fa-solid fa-robot"></i></div><div class="bg-white border border-emerald-100 p-3.5 rounded-2xl rounded-tl-none text-xs text-slate-700 max-w-[85%] shadow-sm">${contentHtml}</div>`;
+            }
+            container.appendChild(msgDiv);
+            container.scrollTop = container.scrollHeight;
+            return id;
+        }
+
+        document.getElementById('chat-form').addEventListener('submit', async e => {
+            e.preventDefault();
+            const input = document.getElementById('chat-input');
+            const q = input.value.trim();
+            if (!q) return;
+            input.value = '';
+            appendMessage('user', q);
+            const loadingId = appendMessage('ai', '', true);
+            try {
+                const reply = await callOpenAI(q);
+                document.getElementById(loadingId).remove();
+                appendMessage('ai', reply);
+            } catch (err) {
+                document.getElementById(loadingId).remove();
+                appendMessage('ai', 'Bağlantı hatası oluştu.');
+            }
+        });
+
+        async function analyzeMyData() {
+            if (fields.length === 0 && ferts.length === 0) return showToast('Önce veri girin!', 'error');
+            const summary = `Tarlalar: ${fields.map(f => `${f.name}(${f.area}da, ${f.crop})`).join(', ')}. Gübreler: ${ferts.map(g => `${g.name} ${g.kgDa}kg/da ${g.cost}TL`).join(', ')}. Yaprak Gübreleri: ${foliars.map(y => `${y.name} ${y.dose}`).join(', ')}. Ekipman: ${others.map(o => `${o.type} ${o.cost}TL`).join(', ')}.`;
+            appendMessage('user', 'Kayıtlı verilerimi analiz et.');
+            const loadingId = appendMessage('ai', '', true);
+            try {
+                const reply = await callOpenAI("Şu çiftçi verilerini analiz edip 3 pratik tavsiye ver: " + summary);
+                document.getElementById(loadingId).remove();
+                appendMessage('ai', reply);
+            } catch (err) {
+                document.getElementById(loadingId).remove();
+                appendMessage('ai', 'Analiz sırasında hata oluştu.');
+            }
+        }
+
+        function downloadAppHTML() {
+            const htmlContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'akilli_tarla_asistani.html';
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast('Uygulama indirildi!');
+        }
+
+        function exportCSV() {
+            let csv = "\uFEFFKategori;Tarih;Tarla;Detay;Maliyet(TL)\n";
+            const getF = id => fields.find(f => f.id === id)?.name || '-';
+            ferts.forEach(x => csv += `Normal Gübre;${x.date};${getF(x.fieldId)};${x.name} (${x.bags} torba);${x.cost}\n`);
+            foliars.forEach(x => csv += `Yaprak Gübresi;${x.date};${getF(x.fieldId)};${x.name} (${x.packs} adet);${x.cost}\n`);
+            irrigations.forEach(x => csv += `Sulama;${x.date} ${x.time || ''};${getF(x.fieldId)};${x.fertName ? x.fertName + ' (' + x.bags + ' torba)' : 'Gübresiz'};${x.cost}\n`);
+            others.forEach(x => csv += `${x.type};${x.date};${getF(x.fieldId)};${x.material};${x.cost}\n`);
+            const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'tarla_verileri.csv';
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast('CSV indirildi!');
+        }
+
+        function exportJSON() {
+            const blob = new Blob([JSON.stringify({ fields, ferts, foliars, others, irrigations })], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'tarla_yedek.json';
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast('Yedek indirildi!');
+        }
+
+        function importJSON(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = ev => {
+                try {
+                    const d = JSON.parse(ev.target.result);
+                    if (d.fields) fields = d.fields;
+                    if (d.ferts) ferts = d.ferts;
+                    if (d.foliars) foliars = d.foliars;
+                    if (d.others) others = d.others;
+                    if (d.irrigations) irrigations = d.irrigations;
+                    saveAll();
+                    showToast('Yedek yüklendi!');
+                } catch { showToast('Geçersiz dosya!', 'error'); }
+            };
+            reader.readAsText(file);
+        }
+
+        function formatDate(d) { return d ? d.split('-').reverse().join('.') : ''; }
+        function escapeHtml(t) { const d = document.createElement('div'); d.textContent = t || ''; return d.innerHTML; }
+        function formatSimpleMarkdown(t) {
+            return escapeHtml(t).replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/\n/g, '<br>');
+        }
+
+        window.onload = function() {
+            const today = new Date();
+            ['fert-date', 'foliar-date', 'other-date'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.valueAsDate = today;
+            });
+            setIrrNow();
+                        loadStickyFertPrefs();
+            loadStickyFuelPrefs();
+            updateAllViews();
+            initCloud();
+        };
+    </script>
+
+</body></html>
