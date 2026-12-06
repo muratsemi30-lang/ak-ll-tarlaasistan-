@@ -2,10 +2,10 @@
   "background_color": "#ffffff",
   "dir": "ltr",
   "display": "standalone",
-  "name": "Akıllı Tarla Asist",
+  "name": "Akilli Tarla Asist",
   "orientation": "any",
   "scope": "/",
-  "short_name": "Akıllı Tarla Asist",
+  "short_name": "Akilli Tarla Asist",
   "start_url": "/",
   "theme_color": "#ffffff",
   "id": "tarla-asist",
@@ -13,15 +13,16 @@
     "finance",
     "weather"
   ],
-    "icons": [
-        {
-            "src": "akilli-tarla-ikon-512.png",
-            "sizes": "512x512",
-            "type": "image/png"
-        },
-        {
-            "src": "akilli-tarla-ikon-512-yuvarlak.png",
-            "sizes": "512x512",
-            "type": "image/png"
-        }
+  "icons": [
+    {
+      "src": "akilli-tarla-ikon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "akilli-tarla-ikon-512-yuvarlak.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
