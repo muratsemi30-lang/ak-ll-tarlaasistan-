@@ -12,5 +12,16 @@
   "categories": [
     "finance",
     "weather"
-  ]
+  ],
+    "icons": [
+        {
+            "src": "akilli-tarla-ikon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "akilli-tarla-ikon-512-yuvarlak.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
 }
